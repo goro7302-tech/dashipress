@@ -1,0 +1,17 @@
+{
+  "name": "dashi-press-generator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node generate-article.mjs",
+    "pdf": "node render-pdf.mjs",
+    "covers": "node render-covers.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "marked": "^18.2.0",
+    "playwright": "1.65.0",
+    "@fontsource/fraunces": "^5.2.0",
+    "@fontsource/inter": "^5.2.0"
+  }
+}

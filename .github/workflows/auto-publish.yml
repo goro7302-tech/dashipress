@@ -1,0 +1,82 @@
+name: Dashi Press — auto-publish a new guide
+
+on:
+  schedule:
+    # Sunday and Wednesday 23:17 JST (14:17 UTC), so guides are ready on Monday and Thursday.
+    # Kept off the top of the hour on purpose: GitHub's scheduler is busiest at :00.
+    # GitHub often starts scheduled runs hours late (and occasionally skips one), so run the
+    # night before: even a long delay still finishes by the next morning.
+    - cron: '17 14 * * 0,3'
+  workflow_dispatch:
+    inputs:
+      category:
+        description: 'Category (leave empty to pick the least-covered one)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install generator dependencies
+        working-directory: scripts
+        run: npm install --no-audit --no-fund
+
+      - name: Generate guide with Claude
+        id: gen
+        working-directory: scripts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CATEGORY: ${{ github.event.inputs.category }}
+        run: |
+          if [ -n "$CATEGORY" ]; then
+            node generate-article.mjs --category "$CATEGORY"
+          else
+            node generate-article.mjs
+          fi
+
+      - name: Install PDF tooling (Chromium + Japanese fonts)
+        working-directory: scripts
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk fonts-noto-core
+          npx playwright install --with-deps chromium
+
+      - name: Render PDF
+        working-directory: scripts
+        run: node render-pdf.mjs "out/${{ steps.gen.outputs.slug }}.md"
+
+      - name: Render Gumroad cover and thumbnail
+        working-directory: scripts
+        run: node render-covers.mjs "${{ steps.gen.outputs.slug }}"
+
+      # The paid full text is kept OUT of the public repo: download the PDF (and the Gumroad
+      # thumbnail) from the run's artifacts and upload them to your checkout platform.
+      - name: Upload full guide (private artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: guide-${{ steps.gen.outputs.slug }}
+          path: |
+            scripts/out/${{ steps.gen.outputs.slug }}.pdf
+            scripts/out/${{ steps.gen.outputs.slug }}.md
+            covers/${{ steps.gen.outputs.slug }}-thumb.png
+          retention-days: 90
+
+      - name: Commit preview to the store
+        env:
+          TITLE: ${{ steps.gen.outputs.title }}
+        run: |
+          git config user.name "dashi-press-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/articles.json covers
+          git commit -m "Store: add guide: $TITLE"
+          git push
