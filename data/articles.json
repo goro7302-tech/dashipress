@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "slug": "rural-japan-road-trip-rental-car-playbook",
+      "title": "Behind the Wheel in Rural Japan: The Independent Traveler's Road Trip Playbook",
+      "subtitle": "Everything you need to rent a car, drive confidently and handle tolls, fuel, parking and problems in the parts of Japan that trains barely reach.",
+      "category": "Travel",
+      "tags": [
+        "road trip",
+        "rental car",
+        "driving in Japan",
+        "rural Japan",
+        "independent travel",
+        "Kyushu",
+        "Shikoku",
+        "Hokkaido"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 17,
+      "publishedAt": "2026-12-06",
+      "cover": {
+        "emoji": "🚗",
+        "hue": 28
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "Why a Car Unlocks the Japan That Trains Can't Reach",
+        "Paperwork: The Permit Question You Must Get Right",
+        "Booking the Right Car (and the Insurance Line Most Visitors Miss)",
+        "Rules of the Road That Catch Foreign Drivers",
+        "Tolls, Fuel, Parking and Navigation",
+        "Seasons, Mountain Roads and Wildlife",
+        "If Something Goes Wrong: Accidents, Breakdowns and Returns",
+        "Three Loops Where a Car Pays Off, Plus Your Pre-Trip Checklist"
+      ],
+      "previewMarkdown": "## Why a Car Unlocks the Japan That Trains Can't Reach\n\nJapan's rail network is famous for good reason, but it is built to connect cities. The moment you want a vine bridge in a mountain gorge, a hot-spring village at the end of a valley road or a caldera rim at sunrise, the timetable starts running your trip. Rural bus lines may run only a handful of times a day, and some run on weekdays only, or only in peak season.\n\nA rental car flips that. You can stop at a farm stand, take the coastal road instead of the tunnel and reach a ryokan whose last bus left at 4 p.m. For two to four people, a car is often comparable in cost to a stack of rural bus and taxi fares, and far more flexible.\n\nThe catch is that Japan rewards preparation. One wrong document means the counter staff simply cannot hand you the keys. A few rules (stopping at every railway crossing, never turning on red) differ from what many visitors are used to. And small practical things, such as which nozzle is diesel or how a coin parking lot locks your wheels, can quietly ruin an afternoon.\n\n### The smartest strategy: rail plus car\n\nDon't drive in Tokyo, Osaka or Kyoto. Parking is scarce and expensive, and public transport is better. Instead:\n\n1. Take the train to a regional hub (for example Kumamoto, Tokushima or Kushiro).\n2. Pick up a car at an **eki-mae** (駅前, \"in front of the station\") rental outlet.\n3. Drive the rural loop for three to six days.\n4. Return the car to the same outlet, or pay a **norisute** (乗り捨て, one-way drop-off) fee to leave it elsewhere.\n\n### Your first action today\n\nBefore booking anything, check whether your country's licence needs an **International Driving Permit** or an **official Japanese translation**. This single question decides whether you can drive at all, and it is covered in the next section along with exactly where to verify it."
+    },
+    {
       "slug": "going-solo-in-japan-foreign-freelancer-setup",
       "title": "Going Solo in Japan: The Foreign Freelancer's Setup Playbook",
       "subtitle": "Set yourself up as a freelancer in Japan in the right order, from visa check and kaigyō todoke to your first tax return, without the costly surprises that catch most newcomers.",
