@@ -59,6 +59,10 @@ jobs:
         working-directory: scripts
         run: node render-covers.mjs "${{ steps.gen.outputs.slug }}"
 
+      - name: Update sitemap
+        working-directory: scripts
+        run: node build-sitemap.mjs
+
       # The paid full text is kept OUT of the public repo: download the PDF (and the Gumroad
       # thumbnail) from the run's artifacts and upload them to your checkout platform.
       - name: Upload full guide (private artifact)
@@ -77,6 +81,6 @@ jobs:
         run: |
           git config user.name "dashi-press-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/articles.json covers
+          git add data/articles.json covers sitemap.xml
           git commit -m "Store: add guide: $TITLE"
           git push
