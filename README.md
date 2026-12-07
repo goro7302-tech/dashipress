@@ -5,6 +5,7 @@
 - **サイト**: リポジトリ直下の静的HTML(GitHub Pagesで `https://dashipress.com/` として公開)
 - **自動執筆**: `scripts/generate-article.mjs`(Claude APIでガイドを1本生成)
 - **カバー画像**: `scripts/render-covers.mjs`(Gumroad用のカバー 1280×720 とサムネイル 1000×1000 を `covers/` に作成)
+- **サイトマップ**: `scripts/build-sitemap.mjs`(全ガイドのページを `sitemap.xml` に載せる。新しいガイドのたびに自動で更新)
 - **自動公開**: `.github/workflows/auto-publish.yml`(毎週日・水の23:17 JSTに実行。混み合う「ちょうどの時刻」を避けています。月・木の朝には新しいガイドができています)
 
 ## 仕組み
