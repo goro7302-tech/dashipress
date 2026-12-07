@@ -84,3 +84,9 @@ jobs:
           git add data/articles.json covers sitemap.xml
           git commit -m "Store: add guide: $TITLE"
           git push
+
+      # Let Bing and other IndexNow search engines know about the new page once it is live.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        working-directory: scripts
+        run: node indexnow.mjs --wait-for "${{ steps.gen.outputs.slug }}"
