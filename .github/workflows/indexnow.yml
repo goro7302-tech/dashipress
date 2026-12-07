@@ -1,0 +1,21 @@
+name: Dashi Press — notify search engines (IndexNow)
+
+# Manual: submit every page in sitemap.xml to IndexNow (Bing and others).
+# New guides are submitted automatically by the auto-publish workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Submit sitemap URLs
+        working-directory: scripts
+        run: node indexnow.mjs

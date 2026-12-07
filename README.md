@@ -6,6 +6,7 @@
 - **自動執筆**: `scripts/generate-article.mjs`(Claude APIでガイドを1本生成)
 - **カバー画像**: `scripts/render-covers.mjs`(Gumroad用のカバー 1280×720 とサムネイル 1000×1000 を `covers/` に作成)
 - **サイトマップ**: `scripts/build-sitemap.mjs`(全ガイドのページを `sitemap.xml` に載せる。新しいガイドのたびに自動で更新)
+- **IndexNow**: `scripts/indexnow.mjs`(Bingなどに新しいページを通知。新しいガイドのたびに自動で実行。手動で全ページを送る場合はActionsの「notify search engines (IndexNow)」を実行)
 - **自動公開**: `.github/workflows/auto-publish.yml`(毎週日・水の23:17 JSTに実行。混み合う「ちょうどの時刻」を避けています。月・木の朝には新しいガイドができています)
 
 ## 仕組み
