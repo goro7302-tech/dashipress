@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "slug": "order-like-a-regular-eating-out-in-japan",
+      "title": "Order Like a Regular: Reading Menus and Eating Out in Japan with Confidence",
+      "subtitle": "The vocabulary, scripts and step-by-step routines for reading Japanese menus, using ticket machines, handling izakaya charges, explaining dietary needs and paying smoothly, from noodle counters to izakaya.",
+      "category": "Language & Culture",
+      "tags": [
+        "food culture",
+        "restaurants",
+        "menu Japanese",
+        "izakaya",
+        "etiquette",
+        "allergies",
+        "travel phrases",
+        "kanji"
+      ],
+      "priceUsd": 9,
+      "readingMinutes": 17,
+      "publishedAt": "2026-12-10",
+      "cover": {
+        "emoji": "🍜",
+        "hue": 18
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "How a Japanese Restaurant Meal Actually Flows",
+        "Reading the Signs Before You Walk In",
+        "Reading the Menu: The Words That Do Most of the Work",
+        "Ticket Machines, Tablets and QR Ordering",
+        "The Izakaya Playbook: Otoshi, Nomihōdai and Last Orders",
+        "Format by Format: Ramen, Sushi, Teishoku, Udon and Cook-Your-Own",
+        "Allergies and Dietary Requirements: Scripts That Work",
+        "Paying, Splitting and Leaving, Plus Your Phrase Sheet and Checklist"
+      ],
+      "previewMarkdown": "## How a Japanese Restaurant Meal Actually Flows\n\nMost of the stress of eating out in Japan comes from not knowing what happens next. The good news is that the sequence is remarkably consistent, from a standing noodle counter to a busy izakaya. Learn the flow once and most of the guesswork disappears.\n\n1. **Entering.** Staff call out いらっしゃいませ (*irasshaimase*, 'welcome'). It is a greeting, not a question, so you don't need to reply. A small nod is plenty.\n2. **Headcount.** You'll hear 何名様ですか (*nanmei-sama desu ka*, 'how many people?'). Hold up fingers or say 二人です (*futari desu*, 'two people'). For one person, say 一人です (*hitori desu*).\n3. **Seating.** You'll be led to a table, a counter (カウンター, *kauntā*) or a raised tatami area (座敷, *zashiki*). On tatami, shoes come off.\n4. **Towel and water.** The おしぼり (*oshibori*, wet towel) is for your hands. Water or tea is usually free. If you see セルフ (*serufu*, 'self-service') near a jug or dispenser, you pour your own.\n5. **Ordering.** Call staff with すみません (*sumimasen*, 'excuse me') at a normal speaking volume, or press the call button (呼び出しボタン, *yobidashi botan*) if your table has one. Waiting silently to be noticed can mean waiting a long time.\n6. **Paying.** In most casual places you pay at the register (レジ, *reji*) by the door, not at the table. Bring the bill slip if one was left on your table and say お会計お願いします (*okaikei onegaishimasu*, 'the bill, please').\n7. **Leaving.** ごちそうさまでした (*gochisōsama deshita*, roughly 'thank you for the meal') on your way out is the single most appreciated phrase in this guide.\n\nThere is no tipping. Leaving extra money on the table usually just means someone runs after you to return it.\n\nIf that's all you take away, you'll already get through most meals smoothly. The rest of this guide covers the places where visitors genuinely get stuck: menus with no pictures, ticket machines, the izakaya cover charge, all-you-can-drink rules, explaining allergies or a vegetarian diet, and splitting the bill."
+    },
+    {
       "slug": "rural-japan-road-trip-rental-car-playbook",
       "title": "Behind the Wheel in Rural Japan: The Independent Traveler's Road Trip Playbook",
       "subtitle": "Everything you need to rent a car, drive confidently and handle tolls, fuel, parking and problems in the parts of Japan that trains barely reach.",
