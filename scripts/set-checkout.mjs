@@ -1,8 +1,10 @@
 // Attach a checkout link (Gumroad / Lemon Squeezy / Stripe Payment Link) to a guide.
 // Usage: node set-checkout.mjs <slug> <https://checkout-url>
+// Also rebuilds the static guide pages so the buy button on the guide page gets the link.
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { buildPages } from "./build-pages.mjs";
 
 const [slug, url] = process.argv.slice(2);
 if (!slug || !/^https:\/\//.test(url ?? "")) {
@@ -19,3 +21,4 @@ if (!a) {
 a.checkoutUrl = url;
 await writeFile(file, JSON.stringify(catalog, null, 2) + "\n");
 console.log(`Checkout link set for "${a.title}".`);
+await buildPages();
