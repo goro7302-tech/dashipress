@@ -2,7 +2,7 @@
 // Submits every URL in sitemap.xml. The key file <key>.txt sits at the site root.
 //
 // Usage: node indexnow.mjs [--wait-for <slug>]
-//   --wait-for  first wait (up to ~10 min) until the live site lists that guide, so the
+//   --wait-for  first wait (up to ~10 min) until that guide's page is live on the site, so the
 //               new page actually exists when search engines come to fetch it.
 import { readFile, readdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -23,9 +23,8 @@ if (waitFor) {
   const deadline = Date.now() + 10 * 60 * 1000;
   for (;;) {
     try {
-      const res = await fetch(`https://${HOST}/data/articles.json?t=${Date.now()}`, { cache: "no-store" });
-      const data = await res.json();
-      if (data.articles?.some((a) => a.slug === waitFor)) break;
+      const res = await fetch(`https://${HOST}/guides/${encodeURIComponent(waitFor)}/?t=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) break;
     } catch {}
     if (Date.now() > deadline) {
       console.log(`"${waitFor}" is not live yet after 10 minutes; submitting anyway.`);

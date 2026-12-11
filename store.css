@@ -66,10 +66,17 @@ article.post .sub { color: var(--muted); font-size: 1.15rem; margin: 0 0 16px; }
 .fade::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(transparent, var(--bg)); }
 
 .paywall { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-top: 8px; }
-.paywall h3 { margin: 0 0 8px; font-family: "Fraunces", Georgia, serif; }
+.paywall h2, .paywall h3 { margin: 0 0 8px; font-family: "Fraunces", Georgia, serif; }
 .paywall ol { color: var(--muted); padding-left: 20px; margin: 8px 0 20px; }
 .btn { display: inline-block; background: var(--accent); color: var(--accent-text); text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 .btn[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+.crumbs { font-size: .88rem; color: var(--muted); margin-bottom: 16px; }
+.crumbs a { color: var(--muted); }
+.more { margin-top: 40px; }
+.more h2 { font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; margin: 0 0 8px; }
+.more ul { padding-left: 20px; margin: 0; }
+.more li { margin: 6px 0; }
+.more .price { font-weight: 400; color: var(--muted); font-size: .9rem; margin-left: 6px; }
 .note { color: var(--muted); font-size: .85rem; margin-top: 12px; }
 
 footer.site { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .88rem; }
