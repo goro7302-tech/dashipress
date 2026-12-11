@@ -75,6 +75,16 @@ jobs:
             covers/${{ steps.gen.outputs.slug }}-thumb.png
           retention-days: 90
 
+      # The same PDF again as a single, non-zipped artifact (named "<slug>.pdf"). GitHub then
+      # serves the bare PDF from a short-lived download link, which the checkout platform can
+      # fetch directly, so the product can be created without downloading anything by hand.
+      - name: Upload full guide PDF (private, not zipped)
+        uses: actions/upload-artifact@v7
+        with:
+          path: scripts/out/${{ steps.gen.outputs.slug }}.pdf
+          archive: false
+          retention-days: 90
+
       - name: Commit preview to the store
         env:
           TITLE: ${{ steps.gen.outputs.title }}
