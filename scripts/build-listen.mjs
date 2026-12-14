@@ -3,8 +3,8 @@
 //   - listen/<slug>/index.html     one player page per free scene, with the full script in the
 //                                  HTML so search engines can read it
 // Audio lives at listen/audio/<slug>/<version>-<NN>.mp3 (NN = line number from 01). A version
-// only uses recorded audio when every one of its lines has a file; until then the player falls
-// back to the device's Japanese voice.
+// only uses that audio when every one of its lines has a file; until then the player falls
+// back to the device's Japanese voice. make-audio.mjs creates the files.
 // Usage: node build-listen.mjs   (build-pages.mjs also runs this)
 import { readFile, writeFile, mkdir, access, readdir, rm } from "node:fs/promises";
 import path from "node:path";
@@ -158,11 +158,17 @@ ${footer()}
 
 async function scenePage(s, scenes, articles) {
   const url = sceneUrl(s);
+  // Audio counts only when every line has a file made from its current text (make-audio.mjs
+  // records the text in manifest.json), so an edited script never plays old audio.
+  const manifest = JSON.parse(await readFile(path.join(root, "listen/audio", s.slug, "manifest.json"), "utf8").catch(() => "{}"));
   const audio = {};
   for (const v of VERSIONS) {
     const lines = s.versions[v.key].lines;
-    const all = await Promise.all(lines.map((_, i) => exists(path.join(root, audioPath(s, v.key, i)))));
-    audio[v.key] = all.every(Boolean);
+    const ok = await Promise.all(lines.map(async (l, i) => {
+      const file = audioPath(s, v.key, i);
+      return manifest[path.basename(file)]?.text === plainText(l.ja) && exists(path.join(root, file));
+    }));
+    audio[v.key] = ok.every(Boolean);
   }
   const data = {
     slug: s.slug,
@@ -219,13 +225,14 @@ ${header}
         <label><input type="checkbox" data-toggle="furi" checked> Furigana</label>
         <label><input type="checkbox" data-toggle="en" checked> English</label>
       </div>
-      <p class="voice-note" data-voice-note hidden>Recorded audio is on its way. Until then you hear your device's built-in Japanese voice.</p>
+      <p class="voice-note" data-voice-note hidden>Audio for this version is on its way. Until then you hear your device's built-in Japanese voice.</p>
 ${VERSIONS.map(versionBlock).join("")}
       <div class="controls" role="group" aria-label="Playback">
         <button type="button" class="btn" data-play>▶ Play all</button>
         <button type="button" class="ctl" data-speed aria-label="Playback speed">1×</button>
         <button type="button" class="ctl" data-repeat aria-pressed="false">Repeat line</button>
-      </div>
+      </div>${Object.values(audio).some(Boolean) ? `
+      <p class="voice-credit">Voices are AI-generated with Google Cloud Text-to-Speech.</p>` : ""}
     </div>
 ${guides.length ? `
     <section class="more">
@@ -272,4 +279,4 @@ export async function buildListen(articles) {
   return scenes;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await buildListen();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await buildListen();

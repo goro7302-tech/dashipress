@@ -1,0 +1,83 @@
+name: Dashi Press — make listening audio
+
+# Run by hand (Actions > "Dashi Press — make listening audio" > Run workflow) after editing the
+# scene scripts in data/listen/scenes.json. Only new or changed lines are sent to Google, and the
+# audio comes back as a pull request to listen to before it goes live.
+# Needs the repository secret GOOGLE_TTS_API_KEY (a Google Cloud API key limited to the
+# Text-to-Speech API).
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: 'One scene only (slug, e.g. restaurant). Leave empty for all free scenes.'
+        required: false
+        default: ''
+      male_voice:
+        description: 'Man''s voice for this run (e.g. ja-JP-Chirp3-HD-Puck). Empty = the usual one.'
+        required: false
+        default: ''
+      female_voice:
+        description: 'Woman''s voice for this run (e.g. ja-JP-Chirp3-HD-Kore). Empty = the usual one.'
+        required: false
+        default: ''
+      force:
+        description: 'Remake every line, even unchanged ones'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: listen-audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Make audio with Google Cloud Text-to-Speech
+        working-directory: scripts
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          SCENE: ${{ github.event.inputs.scene }}
+          MALE_VOICE: ${{ github.event.inputs.male_voice }}
+          FEMALE_VOICE: ${{ github.event.inputs.female_voice }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          set -- 
+          if [ -n "$SCENE" ]; then set -- "$@" --scene "$SCENE"; fi
+          if [ "$FORCE" = "true" ]; then set -- "$@" --force; fi
+          node make-audio.mjs "$@"
+
+      - name: Rebuild the listening pages
+        working-directory: scripts
+        run: node build-pages.mjs
+
+      - name: Open a pull request with the audio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain listen sitemap.xml)" ]; then
+            echo "Nothing changed: every line already has up-to-date audio."
+            exit 0
+          fi
+          branch="listen-audio-${{ github.run_number }}"
+          git config user.name "dashi-press-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git switch -c "$branch"
+          git add listen sitemap.xml
+          git commit -m "Listening: update audio"
+          git push -u origin "$branch"
+          if ! gh pr create --base main --head "$branch" \
+              --title "リスニング: 音声を更新" \
+              --body "台本から作った音声です。マージ前に練習ページで聞いて確かめてください。"; then
+            echo "::warning::Could not open the pull request automatically. Open it from the branch $branch on GitHub (or allow Actions to create pull requests under Settings > Actions > General)."
+          fi
