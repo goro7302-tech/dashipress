@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "slug": "navigating-japanese-healthcare-foreign-residents",
+      "title": "See a Doctor Without the Stress: Navigating Japanese Healthcare as a Foreign Resident",
+      "subtitle": "Know exactly where to go, what to say, what to bring and how to keep the bill under control, from a head cold to a hospital stay.",
+      "category": "Living in Japan",
+      "tags": [
+        "healthcare",
+        "health insurance",
+        "living in Japan",
+        "pharmacy",
+        "emergencies",
+        "expat life",
+        "My Number"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 17,
+      "publishedAt": "2026-12-14",
+      "cover": {
+        "emoji": "🏥",
+        "hue": 190
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "How Japanese Healthcare Is Actually Organized",
+        "Choosing Where to Go: Clinic Types and Departments",
+        "Your First Visit, Step by Step",
+        "The Pharmacy, Prescriptions and Your Medication Notebook",
+        "Paying: Copays, Self-Pay Items and Capping Big Bills",
+        "Nights, Weekends and Emergencies",
+        "Prevention, Dental Care and Mental Health",
+        "Templates, Phrases and Checklists"
+      ],
+      "previewMarkdown": "## The One Thing Nobody Tells You\n\nIn many countries, getting medical care starts with a gatekeeper: a family doctor, an insurer's hotline, a referral. Japan mostly skips that step. With valid health insurance you can walk into almost any clinic, including a specialist's, often without an appointment, and pay a fixed share of the bill at the counter. For most working-age residents that share is 30%.\n\nThat freedom is also the source of confusion. Nobody tells you *where* to go, the signs are in Japanese, and the system quietly penalizes you for going to the wrong place.\n\nThis guide gives you the decision rules, vocabulary and templates to get from 'I feel awful' to 'medicine in hand' calmly.\n\n> This guide explains how the system generally works. It is not medical, legal or insurance advice. In an emergency, call 119.\n\n### Three rules that solve most problems\n\n**1. Start small.** For anything that isn't an emergency, go to a clinic (クリニック *kurinikku*, 医院 *iin* or 診療所 *shinryōjo*), legally a facility with fewer than 20 beds. Large hospitals (病院 *byōin*), especially university hospitals, expect a referral letter (紹介状 *shōkaijō*) and can charge an extra self-pay fee if you arrive without one.\n\n**2. Pick the department yourself.** Clinics list their specialties on the sign. When unsure, 内科 *naika* (internal medicine) is the closest thing to a general practitioner for adults, and 小児科 *shōnika* (pediatrics) is the starting point for children.\n\n**3. Bring three things.** Proof of insurance (your My Number Card registered for health insurance, or the document your insurer issued you), cash, and a written list of your symptoms. Many small clinics still don't take cards, and a doctor who struggles with spoken English often reads it well.\n\nThe rest of this guide walks through each department, a first visit minute by minute, the pharmacy, how billing and the monthly cost cap work, what to do at 2 a.m., and ready-to-use Japanese templates you can screenshot today."
+    },
+    {
       "slug": "order-like-a-regular-eating-out-in-japan",
       "title": "Order Like a Regular: Reading Menus and Eating Out in Japan with Confidence",
       "subtitle": "The vocabulary, scripts and step-by-step routines for reading Japanese menus, using ticket machines, handling izakaya charges, explaining dietary needs and paying smoothly, from noodle counters to izakaya.",
