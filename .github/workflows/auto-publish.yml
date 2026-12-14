@@ -91,7 +91,7 @@ jobs:
         run: |
           git config user.name "dashi-press-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/articles.json covers sitemap.xml guides index.html
+          git add data/articles.json covers sitemap.xml guides index.html listen
           git commit -m "Store: add guide: $TITLE"
           git push
 
