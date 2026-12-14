@@ -1,0 +1,46 @@
+/* Listening practice pages. Builds on store.css. */
+.listen-h { font-family: "Fraunces", Georgia, serif; font-size: 1.4rem; margin: 8px 0 12px; }
+.listen-lead { color: var(--muted); margin: -4px 0 16px; }
+.card.scene .ja-title { color: var(--text); font-size: 1rem; }
+.card.locked { opacity: .72; }
+.card.locked:hover { transform: none; box-shadow: none; }
+.listen-request { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin: 8px 0 40px; }
+.listen-request h2 { font-family: "Fraunces", Georgia, serif; margin: 0 0 8px; font-size: 1.3rem; }
+.listen-request p { color: var(--muted); margin: 0 0 16px; }
+.listen-install { color: var(--muted); font-size: .9rem; padding-bottom: 40px; }
+.scene-post .listen-request { margin-top: 40px; }
+
+.player { margin-top: 24px; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+.tabs button { font: inherit; font-weight: 700; text-align: left; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
+.tabs button span { display: block; font-weight: 400; font-size: .82rem; color: var(--muted); }
+.tabs button[aria-selected="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.toggles { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 4px 0 12px; font-size: .95rem; }
+.toggles label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.toggles input { width: 18px; height: 18px; accent-color: var(--accent); }
+.toggles input:disabled + * , .toggles label:has(input:disabled) { opacity: .5; }
+.voice-note { background: var(--chip); color: var(--muted); border-radius: 10px; padding: 8px 12px; font-size: .88rem; }
+.version .about { color: var(--muted); font-size: .95rem; margin: 8px 0; }
+
+.lines { list-style: none; padding: 0; margin: 0 0 96px; }
+.line { display: flex; gap: 12px; align-items: flex-start; padding: 12px; margin: 0 -12px; border-radius: 12px; cursor: pointer; }
+.line:hover { background: var(--surface); }
+.line.is-playing { background: var(--surface); box-shadow: inset 3px 0 0 var(--accent); }
+.line-play { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--accent); font-size: .8rem; cursor: pointer; margin-top: 4px; }
+.line[data-s="B"] .line-play { border-color: var(--accent); }
+.line-text { min-width: 0; }
+.who { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.ja { font-size: 1.35rem; line-height: 2.1; margin: 0; font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif; }
+.ja rt { font-size: .5em; color: var(--muted); }
+.en { margin: 2px 0 0; color: var(--text); }
+.en-note { display: block; color: var(--muted); font-size: .88rem; }
+body.hide-ja .ja { display: none; }
+body.hide-furi rt { display: none; }
+body.hide-ja.hide-en .line-text::after { content: "Listen first. Tap a line to hear it again."; color: var(--muted); font-size: .9rem; }
+body.hide-en .en { display: none; }
+
+.controls { position: sticky; bottom: 0; display: flex; gap: 8px; align-items: center; padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--bg) 30%); }
+.controls .btn { flex: 1; text-align: center; }
+.ctl { font: inherit; font-weight: 600; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; }
+.ctl[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 520px) { .ja { font-size: 1.2rem; } .ctl { padding: 11px 10px; } }

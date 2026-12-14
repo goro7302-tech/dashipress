@@ -1,0 +1,162 @@
+{
+  "pack": {
+    "name": "Everyday Scenes Pack",
+    "checkoutUrl": ""
+  },
+  "scenes": [
+    {
+      "slug": "convenience-store",
+      "number": 1,
+      "free": true,
+      "emoji": "🏪",
+      "hue": 150,
+      "title": "At the convenience store register",
+      "titleJa": "コンビニのレジ",
+      "summary": "Heat it up? Need a bag? Point card? The rapid-fire questions every konbini clerk asks, from the textbook version to the real one.",
+      "relatedGuides": ["anime-japanese-vs-real-japanese"],
+      "versions": {
+        "polite": {
+          "about": "A store clerk to a customer, in standard polite store Japanese.",
+          "lines": [
+            { "s": "B", "role": "Clerk", "ja": "いらっしゃいませ。", "en": "Welcome." },
+            { "s": "B", "role": "Clerk", "ja": "こちら、{温|あたた}めますか？", "en": "Would you like this heated?" },
+            { "s": "A", "role": "Customer", "ja": "はい、お{願|ねが}いします。", "en": "Yes, please." },
+            { "s": "B", "role": "Clerk", "ja": "お{箸|はし}はおつけしますか？", "en": "Would you like chopsticks with that?" },
+            { "s": "A", "role": "Customer", "ja": "{一膳|いちぜん}お{願|ねが}いします。", "en": "One pair, please." },
+            { "s": "B", "role": "Clerk", "ja": "{袋|ふくろ}はご{利用|りよう}ですか？", "en": "Do you need a bag?" },
+            { "s": "A", "role": "Customer", "ja": "いえ、{大丈夫|だいじょうぶ}です。", "en": "No, I'm fine, thank you." },
+            { "s": "B", "role": "Clerk", "ja": "ポイントカードはお{持|も}ちですか？", "en": "Do you have a point card?" },
+            { "s": "A", "role": "Customer", "ja": "いえ、{持|も}っていないです。", "en": "No, I don't." },
+            { "s": "B", "role": "Clerk", "ja": "お{会計|かいけい}、{八百六十四円|はっぴゃくろくじゅうよえん}です。", "en": "Your total is 864 yen." },
+            { "s": "A", "role": "Customer", "ja": "カードでお{願|ねが}いします。", "en": "By card, please." },
+            { "s": "B", "role": "Clerk", "ja": "こちらにタッチをお{願|ねが}いします。", "en": "Please tap your card here." },
+            { "s": "B", "role": "Clerk", "ja": "レシートはご{利用|りよう}ですか？", "en": "Would you like your receipt?" },
+            { "s": "A", "role": "Customer", "ja": "{大丈夫|だいじょうぶ}です。", "en": "No, thank you.", "note": "大丈夫 here means \"I'm fine without it\"." },
+            { "s": "B", "role": "Clerk", "ja": "ありがとうございました。", "en": "Thank you very much." }
+          ]
+        },
+        "casual": {
+          "about": "The same clerk and customer, but the fast, worn-down way busy clerks really talk, with short replies from a regular.",
+          "lines": [
+            { "s": "B", "role": "Clerk", "ja": "しゃーせー。", "en": "'Lo!", "note": "A worn-down いらっしゃいませ." },
+            { "s": "B", "role": "Clerk", "ja": "{温|あたた}めますー？", "en": "Heat it up?" },
+            { "s": "A", "role": "Customer", "ja": "あ、お{願|ねが}いします。", "en": "Oh, yeah, please." },
+            { "s": "B", "role": "Clerk", "ja": "お{箸|はし}いります？", "en": "Chopsticks?" },
+            { "s": "A", "role": "Customer", "ja": "あ、{一|ひと}つで。", "en": "Just one." },
+            { "s": "B", "role": "Clerk", "ja": "{袋|ふくろ}いります？", "en": "Need a bag?" },
+            { "s": "A", "role": "Customer", "ja": "あ、{大丈夫|だいじょうぶ}です。", "en": "Nah, I'm good." },
+            { "s": "B", "role": "Clerk", "ja": "ポイントカードは？", "en": "Point card?" },
+            { "s": "A", "role": "Customer", "ja": "ないです。", "en": "Don't have one." },
+            { "s": "B", "role": "Clerk", "ja": "{864円|はっぴゃくろくじゅうよえん}になりまーす。", "en": "That'll be 864." },
+            { "s": "A", "role": "Customer", "ja": "{Suica|すいか}で。", "en": "Suica.", "note": "Suica is a train card that also pays in shops." },
+            { "s": "B", "role": "Clerk", "ja": "はい、どうぞー。", "en": "Go ahead." },
+            { "s": "B", "role": "Clerk", "ja": "レシートいいですか？", "en": "No receipt, right?", "note": "いい here means \"okay without it\"." },
+            { "s": "A", "role": "Customer", "ja": "あ、いいです。", "en": "Yeah, no thanks." },
+            { "s": "B", "role": "Clerk", "ja": "あざっしたー。", "en": "Thanks!", "note": "A worn-down ありがとうございました." }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "restaurant",
+      "number": 2,
+      "free": true,
+      "emoji": "🍜",
+      "hue": 18,
+      "title": "Ordering and paying at a restaurant",
+      "titleJa": "飲食店で注文と会計",
+      "summary": "From \"How many?\" to \"Separate checks?\", first at a polite set-meal restaurant, then at a loud, friendly izakaya.",
+      "relatedGuides": ["order-like-a-regular-eating-out-in-japan"],
+      "versions": {
+        "polite": {
+          "about": "Restaurant staff to a customer at a set-meal restaurant, in polite service Japanese.",
+          "lines": [
+            { "s": "B", "role": "Staff", "ja": "いらっしゃいませ。{何名様|なんめいさま}ですか？", "en": "Welcome. How many are in your party?" },
+            { "s": "A", "role": "Customer", "ja": "{二人|ふたり}です。", "en": "Two." },
+            { "s": "B", "role": "Staff", "ja": "こちらのお{席|せき}へどうぞ。", "en": "Right this way, please." },
+            { "s": "B", "role": "Staff", "ja": "お{冷|ひや}です。お{決|き}まりになりましたら、こちらのボタンでお{呼|よ}びください。", "en": "Here's some water. When you're ready, please press this button to call us." },
+            { "s": "A", "role": "Customer", "ja": "すみません、{注文|ちゅうもん}お{願|ねが}いします。", "en": "Excuse me, we're ready to order." },
+            { "s": "A", "role": "Customer", "ja": "{日替|ひが}わり{定食|ていしょく}を{二|ふた}つお{願|ねが}いします。", "en": "Two of the daily set meals, please." },
+            { "s": "B", "role": "Staff", "ja": "ご{飯|はん}の{大盛|おおも}りは{無料|むりょう}ですが、いかがなさいますか？", "en": "A large serving of rice is free. Would you like one?" },
+            { "s": "A", "role": "Customer", "ja": "{普通|ふつう}でお{願|ねが}いします。", "en": "Regular, please." },
+            { "s": "B", "role": "Staff", "ja": "かしこまりました。{少々|しょうしょう}お{待|ま}ちください。", "en": "Certainly. Just a moment, please." },
+            { "s": "B", "role": "Staff", "ja": "ラストオーダーのお{時間|じかん}ですが、ご{注文|ちゅうもん}はよろしいですか？", "en": "It's time for last orders. Is there anything else you'd like?" },
+            { "s": "A", "role": "Customer", "ja": "{大丈夫|だいじょうぶ}です。お{会計|かいけい}お{願|ねが}いします。", "en": "We're fine. The check, please." },
+            { "s": "B", "role": "Staff", "ja": "お{会計|かいけい}はご{一緒|いっしょ}でよろしいですか？", "en": "Will that be one bill together?" },
+            { "s": "A", "role": "Customer", "ja": "{別々|べつべつ}でお{願|ねが}いします。", "en": "Separately, please." },
+            { "s": "B", "role": "Staff", "ja": "ありがとうございました。またお{越|こ}しくださいませ。", "en": "Thank you very much. Please come again." }
+          ]
+        },
+        "casual": {
+          "about": "A lively izakaya worker and a customer out with a friend. Casual, loud and quick.",
+          "lines": [
+            { "s": "B", "role": "Staff", "ja": "いらっしゃいませー！{何名|なんめい}さまですかー？", "en": "Hi there! How many?" },
+            { "s": "A", "role": "Customer", "ja": "{二人|ふたり}で。", "en": "Two of us." },
+            { "s": "B", "role": "Staff", "ja": "カウンターでも{大丈夫|だいじょうぶ}ですか？", "en": "Is the counter okay?" },
+            { "s": "A", "role": "Customer", "ja": "{全然|ぜんぜん}{大丈夫|だいじょうぶ}です。", "en": "Totally fine." },
+            { "s": "A", "role": "Customer", "ja": "すみませーん！", "en": "Excuse me!", "note": "Calling the staff over." },
+            { "s": "B", "role": "Staff", "ja": "はーい、ただいまー！", "en": "Coming!" },
+            { "s": "A", "role": "Customer", "ja": "とりあえず{生|なま}{二|ふた}つで。", "en": "Two draft beers to start.", "note": "とりあえず means \"for now\": the classic first order." },
+            { "s": "A", "role": "Customer", "ja": "あと、{枝豆|えだまめ}と{唐揚|からあ}げ。", "en": "Oh, and edamame and fried chicken." },
+            { "s": "B", "role": "Staff", "ja": "{生|なま}{二|ふた}つ、{枝豆|えだまめ}、{唐揚|からあ}げですね。{喜|よろこ}んでー！", "en": "Two drafts, edamame, fried chicken. You got it!" },
+            { "s": "A", "role": "Customer", "ja": "すみません、お{会計|かいけい}お{願|ねが}いしまーす。", "en": "Excuse me, can we get the check?" },
+            { "s": "B", "role": "Staff", "ja": "ご{一緒|いっしょ}で{大丈夫|だいじょうぶ}ですか？", "en": "All on one bill?" },
+            { "s": "A", "role": "Customer", "ja": "あ、{別々|べつべつ}で。", "en": "Oh, separate." },
+            { "s": "B", "role": "Staff", "ja": "ありがとうございましたー！", "en": "Thanks so much!" }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "station-and-trains",
+      "number": 3,
+      "free": true,
+      "emoji": "🚃",
+      "hue": 205,
+      "title": "At the station and on the train",
+      "titleJa": "駅と電車",
+      "summary": "Platform announcements, asking which platform, and what friends actually say when the train is late.",
+      "relatedGuides": [],
+      "versions": {
+        "polite": {
+          "about": "Platform announcements, and a station attendant answering a passenger politely.",
+          "lines": [
+            { "s": "B", "role": "Announcement", "ja": "まもなく、{二番線|にばんせん}に、{快速|かいそく}、{東京|とうきょう}{行|ゆ}きが{参|まい}ります。", "en": "The rapid train bound for Tokyo will soon arrive at platform 2." },
+            { "s": "B", "role": "Announcement", "ja": "{危|あぶ}ないですから、{黄色|きいろ}い{線|せん}の{内側|うちがわ}までお{下|さ}がりください。", "en": "For your safety, please stand behind the yellow line." },
+            { "s": "B", "role": "Announcement", "ja": "ただいま、{人身事故|じんしんじこ}の{影響|えいきょう}で、{上下線|じょうげせん}とも{遅|おく}れが{出|で}ております。", "en": "Due to an accident involving a person, trains in both directions are currently delayed." },
+            { "s": "A", "role": "Passenger", "ja": "すみません、{新宿|しんじゅく}に{行|い}きたいんですが、{何番線|なんばんせん}ですか？", "en": "Excuse me, I'd like to get to Shinjuku. Which platform is it?" },
+            { "s": "B", "role": "Station staff", "ja": "{新宿|しんじゅく}でしたら、{四番線|よんばんせん}の{中央線|ちゅうおうせん}にお{乗|の}りください。", "en": "For Shinjuku, please take the Chuo Line from platform 4." },
+            { "s": "A", "role": "Passenger", "ja": "{乗|の}り{換|か}えはありますか？", "en": "Do I need to change trains?" },
+            { "s": "B", "role": "Station staff", "ja": "いいえ、{乗|の}り{換|か}えなしで{行|い}けます。", "en": "No, it goes straight there." },
+            { "s": "A", "role": "Passenger", "ja": "{今|いま}、どのくらい{遅|おく}れていますか？", "en": "How long is the delay right now?" },
+            { "s": "B", "role": "Station staff", "ja": "{十五分|じゅうごふん}ほど{遅|おく}れております。", "en": "It's running about fifteen minutes late." },
+            { "s": "A", "role": "Passenger", "ja": "わかりました。ありがとうございます。", "en": "I see. Thank you." },
+            { "s": "B", "role": "Announcement", "ja": "ドアが{閉|し}まります。ご{注意|ちゅうい}ください。", "en": "The doors are closing. Please stand clear." }
+          ]
+        },
+        "casual": {
+          "about": "Two friends on a delayed commute, talking to each other. The last line is said to strangers on a packed train.",
+          "lines": [
+            { "s": "B", "role": "Friend", "ja": "やば、{電車|でんしゃ}{遅|おく}れてる。", "en": "Ugh, the train's late." },
+            { "s": "A", "role": "Friend", "ja": "マジ？どのくらい？", "en": "Seriously? How late?" },
+            { "s": "B", "role": "Friend", "ja": "{十五分|じゅうごふん}だって。{人身事故|じんしんじこ}っぽい。", "en": "Fifteen minutes, apparently. Sounds like someone got hit.", "note": "だって means \"they say\"." },
+            { "s": "A", "role": "Friend", "ja": "うわ、{最悪|さいあく}。{間|ま}に{合|あ}うかな。", "en": "Oh no, that's the worst. Think we'll make it?" },
+            { "s": "B", "role": "Friend", "ja": "{次|つぎ}で{乗|の}り{換|か}えね。", "en": "We change at the next stop, okay?" },
+            { "s": "A", "role": "Friend", "ja": "{何線|なにせん}だっけ？", "en": "Which line was it again?", "note": "だっけ checks something you've forgotten." },
+            { "s": "B", "role": "Friend", "ja": "{中央線|ちゅうおうせん}。{四番線|よんばんせん}ね。", "en": "The Chuo Line. Platform 4." },
+            { "s": "A", "role": "Friend", "ja": "{了解|りょうかい}。あ、{来|き}た{来|き}た。", "en": "Got it. Oh, here it comes." },
+            { "s": "B", "role": "Friend", "ja": "{混|こ}んでるねー。{奥|おく}まで{詰|つ}めよ。", "en": "It's packed. Let's squeeze further in." },
+            { "s": "A", "role": "Friend", "ja": "すみません、{降|お}りまーす。", "en": "Sorry, getting off!", "note": "Said to people in the way." }
+          ]
+        }
+      }
+    },
+    { "slug": "deliveries", "number": 4, "free": false, "emoji": "📦", "hue": 35, "title": "Parcels and redelivery", "titleJa": "宅配便の受け取りと再配達", "summary": "Signing for a parcel, missed-delivery slips and asking for redelivery.", "relatedGuides": ["renting-an-apartment-in-japan-as-a-foreigner"] },
+    { "slug": "phone-calls", "number": 5, "free": false, "emoji": "📞", "hue": 260, "title": "Booking and asking by phone", "titleJa": "電話で予約と問い合わせ", "summary": "The hardest scene: no faces, bad audio and set phrases like 折り返しお電話いたします.", "relatedGuides": ["japanese-b2b-client-first-email-to-first-invoice"] },
+    { "slug": "clinic-and-pharmacy", "number": 6, "free": false, "emoji": "🏥", "hue": 175, "title": "Clinic and pharmacy", "titleJa": "病院と薬局", "summary": "Reception, the doctor's questions and picking up medicine.", "relatedGuides": ["first-30-days-in-japan-paperwork-playbook"] },
+    { "slug": "city-hall", "number": 7, "free": false, "emoji": "🏛️", "hue": 220, "title": "At the city hall counter", "titleJa": "役所の窓口", "summary": "Taking a number, filling in forms and showing ID at the ward office.", "relatedGuides": ["first-30-days-in-japan-paperwork-playbook"] },
+    { "slug": "neighbors", "number": 8, "free": false, "emoji": "🏘️", "hue": 95, "title": "Neighbors and trash day", "titleJa": "ご近所とゴミ出し", "summary": "Small talk on trash day, the circulating notice board and meeting the neighbors.", "relatedGuides": ["renting-an-apartment-in-japan-as-a-foreigner"] },
+    { "slug": "playground", "number": 9, "free": false, "emoji": "🛝", "hue": 50, "title": "At the playground", "titleJa": "公園と子どもの言葉", "summary": "What kids really say (貸して, ずるい, 入れて) and how parents talk to each other.", "relatedGuides": [] },
+    { "slug": "friends-and-slang", "number": 10, "free": false, "emoji": "💬", "hue": 330, "title": "Making plans with friends", "titleJa": "友達との会話とスラング", "summary": "Shortcuts and slang like マジで, ヤバい, それな and ～じゃん.", "relatedGuides": ["anime-japanese-vs-real-japanese"] }
+  ]
+}

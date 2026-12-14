@@ -2,6 +2,7 @@
 //   - guides/<slug>/index.html for every guide (title, description, preview text, price,
 //     canonical link, social-share tags and structured data already in the HTML)
 //   - the guide list on the home page (index.html, between the guides:start/end markers)
+//   - the listening practice pages under listen/ (build-listen.mjs)
 //   - sitemap.xml
 // Usage: node build-pages.mjs   (also run by the auto-publish workflow and set-checkout.mjs)
 import { readFile, writeFile, mkdir, access, readdir, rm } from "node:fs/promises";
@@ -9,6 +10,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { root, SITE, BRAND, loadArticles, guidePath, guideUrl, day, esc, jsonLd, price, coverStyle, md, card } from "./lib/site.mjs";
 import { buildSitemap } from "./build-sitemap.mjs";
+import { buildListen, loadScenes, scenesForGuide, scenePath } from "./build-listen.mjs";
 
 const exists = (p) => access(p).then(() => true, () => false);
 
@@ -41,7 +43,7 @@ ${extra}</head>`;
 
 const header = `<header class="site"><div class="wrap">
   <a class="logo" href="/" data-brand>Dashi <span>Press</span></a>
-  <nav class="site"><a href="/">Guides</a><a href="/legal.html">Terms &amp; refunds</a></nav>
+  <nav class="site"><a href="/">Guides</a><a href="/listen/">Listening</a><a href="/legal.html">Terms &amp; refunds</a></nav>
 </div></header>`;
 
 const footer = `<footer class="site"><div class="wrap">
@@ -55,13 +57,14 @@ function related(a, all) {
   return [...same, ...others.filter((x) => x.category !== a.category)].slice(0, 3);
 }
 
-async function guidePage(a, all) {
+async function guidePage(a, all, scenes = []) {
   const url = guideUrl(a);
   const hasCover = await exists(path.join(root, "covers", `${a.slug}.png`));
   const image = hasCover ? `${SITE}/covers/${encodeURIComponent(a.slug)}.png` : "";
   const checkout = a.checkoutUrl || "";
   const toc = (a.tableOfContents || []).map((t) => `<li>${esc(t)}</li>`).join("");
   const more = related(a, all);
+  const practice = scenesForGuide(scenes, a.slug);
 
   const product = {
     "@context": "https://schema.org",
@@ -118,7 +121,14 @@ ${header}
       <a class="btn" ${checkout ? `href="${esc(checkout)}" rel="noopener"` : 'aria-disabled="true"'}>${checkout ? "Get the full guide" : "Coming soon"}</a>
       <p class="note">Secure checkout by our payment partner. Taxes calculated at checkout. 14-day refund if the guide isn't useful to you.${a.aiAssisted ? " This guide was drafted with AI assistance." : ""}</p>
     </section>
-${more.length ? `    <section class="more">
+${practice.length ? `    <section class="more">
+      <h2>Practice the Japanese out loud</h2>
+      <p class="note">Free listening practice: hear the scene in polite and everyday Japanese, with furigana and English.</p>
+      <ul>${practice.map((s) => `
+        <li><a href="${scenePath(s)}">${esc(s.title)}</a> <span class="price" lang="ja">${esc(s.titleJa)}</span></li>`).join("")}
+      </ul>
+    </section>
+` : ""}${more.length ? `    <section class="more">
       <h2>More guides</h2>
       <ul>${more.map((m) => `
         <li><a href="${guidePath(m)}">${esc(m.title)}</a> <span class="price">${price(m.priceUsd)}</span></li>`).join("")}
@@ -134,6 +144,7 @@ ${footer}
 
 export async function buildPages() {
   const all = await loadArticles();
+  const { scenes } = await loadScenes();
 
   // 1. One static page per guide. Remove pages of guides that no longer exist.
   const guidesDir = path.join(root, "guides");
@@ -143,7 +154,7 @@ export async function buildPages() {
   for (const a of all) {
     const dir = path.join(guidesDir, a.slug);
     await mkdir(dir, { recursive: true });
-    await writeFile(path.join(dir, "index.html"), await guidePage(a, all));
+    await writeFile(path.join(dir, "index.html"), await guidePage(a, all, scenes));
   }
 
   // 2. The guide list on the home page, so crawlers see every guide and its link.
@@ -155,9 +166,12 @@ export async function buildPages() {
   const cards = all.length ? all.map(card).join("") : '\n      <p class="empty">No guides yet.</p>';
   await writeFile(indexFile, index.slice(0, i + start.length) + cards + "\n      " + index.slice(j));
 
-  // 3. Sitemap.
+  // 3. Listening practice pages.
+  await buildListen(all);
+
+  // 4. Sitemap.
   await buildSitemap(all);
-  console.log(`Built ${all.length} guide pages, the home page list and sitemap.xml`);
+  console.log(`Built ${all.length} guide pages, the home page list, the listening pages and sitemap.xml`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) await buildPages();

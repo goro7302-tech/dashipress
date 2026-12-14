@@ -1,9 +1,11 @@
-// Rebuilds sitemap.xml from data/articles.json so every guide page is listed.
+// Rebuilds sitemap.xml from data/articles.json and data/listen/scenes.json so every guide and
+// listening page is listed.
 // Usage: node build-sitemap.mjs   (build-pages.mjs also runs this)
 import { writeFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { root, SITE, loadArticles, guideUrl, day } from "./lib/site.mjs";
+import { loadScenes, listenUrls } from "./build-listen.mjs";
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));
 
@@ -13,6 +15,7 @@ export async function buildSitemap(articles) {
   const urls = [
     { loc: `${SITE}/`, lastmod: newest, changefreq: "weekly", priority: "1.0" },
     ...articles.map((a) => ({ loc: guideUrl(a), lastmod: day(a.publishedAt), changefreq: "monthly", priority: "0.8" })),
+    ...listenUrls((await loadScenes()).scenes).map((loc) => ({ loc, changefreq: "monthly", priority: "0.7" })),
     { loc: `${SITE}/legal.html`, changefreq: "yearly", priority: "0.2" },
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
