@@ -44,6 +44,16 @@ GitHub Actions(週2回)
 
 
 
+## リスニング練習の音声
+
+台本は `data/listen/scenes.json` にあります。台本を直したら、GitHub の Actions で「Dashi Press — make listening audio」を開き、Run workflow を押します。変わった行だけ Google Cloud Text-to-Speech(Chirp 3 HD)で音声にして、プルリクエストを出します。練習ページで聞いて問題なければマージしてください。
+
+- 最初に一度だけ: Google Cloud で Text-to-Speech API を有効にし、Text-to-Speech だけに制限した APIキーを作って、Settings › Secrets and variables › Actions に `GOOGLE_TTS_API_KEY` として登録します。
+- 声と速さは `scenes.json` の `"audio"` で変えられます(なければ男性 Charon、女性 Aoede)。Google が読み間違える行は、その行に `"say": "かなの読み"` を足すと、そちらで読ませます。
+- 台本を直したのに音声がまだ古いときは、ページは自動で端末の読み上げに戻ります。
+- 有料の場面の音声はここでは作りません(このリポジトリは公開されているため)。
+- 送る文字数の確認だけなら `node scripts/make-audio.mjs --dry-run`(キー不要)。無料3場面の丁寧版と普段版で約1,000文字です。
+
 ## ローカルで動かす
 
 ```bash
