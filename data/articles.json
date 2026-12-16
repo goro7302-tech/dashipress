@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "slug": "hired-in-japan-foreign-professional-job-search",
+      "title": "Hired in Japan: The Foreign Professional's Job-Search Playbook",
+      "subtitle": "Write a proper rirekisho and shokumu keirekisho, work with recruiters, pass multi-round interviews, and read a Japanese job offer line by line before you sign.",
+      "category": "Business",
+      "tags": [
+        "jobs",
+        "career",
+        "rirekisho",
+        "interviews",
+        "job offers",
+        "working in Japan",
+        "business Japanese"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 18,
+      "publishedAt": "2026-12-16",
+      "cover": {
+        "emoji": "💼",
+        "hue": 212
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "Know Which Job Market You're Entering",
+        "The Two Documents: Rirekisho and Shokumu Keirekisho",
+        "Where the Jobs Are: Agents, Direct Applications and Referrals",
+        "The Interview Process, Round by Round",
+        "Reading the Offer: Employment Types, Pay Structure and Red Flags",
+        "Visas, Start Dates and Resigning Gracefully",
+        "Checklists and Copy-Ready Templates"
+      ],
+      "previewMarkdown": "## Know Which Job Market You're Entering\n\nMost job-search advice treats Japan as a single market. In practice, foreign professionals move through **three parallel markets**, and each has different rules. Before you write a single document, decide which one you are targeting, because it changes the language you apply in, the documents you send and how long the process takes.\n\n### 1. The international market (gaishikei and global teams)\n\n**外資系 (gaishikei)** means foreign-affiliated companies. Add to this the global divisions of Japanese firms that work in English. Here an English CV is often accepted, interviews may be in English, and processes move faster. Competition is high, because bilingual Japanese candidates apply too.\n\n### 2. The domestic Japanese market\n\nThese are **日系企業 (nikkei kigyō)**, Japanese companies, hiring for roles where daily work happens in Japanese. They expect a **履歴書 (rirekisho)**, a standardized résumé, and a **職務経歴書 (shokumu keirekisho)**, a career history. Many of them also expect Japanese at a level you can use in meetings. Job ads often say **ビジネスレベル (bijinesu reberu)**, business level. That label is vague, so ask what it means in that specific role.\n\n### 3. The specialist shortage market\n\nEngineers, data specialists and some technical trades are in demand. In this market companies sometimes relax the language requirement in exchange for hard skills. You will still go through Japanese-style steps such as aptitude tests, multiple interviews and a formal offer document. But your portfolio carries more weight than polished keigo.\n\n### A quick self-diagnosis\n\nAnswer these three questions honestly:\n\n- **Can I handle a 45-minute interview in Japanese without notes?** If not, focus on markets 1 and 3 for now.\n- **Do I already have a status of residence that allows work?** If not, you need an employer willing to sponsor you. Ask about this at the very first contact.\n- **Is my experience easy to describe in Japanese job categories?** Titles like 'Growth Lead' often need translating into something a Japanese HR team recognizes, such as Web marketing manager.\n\nThe rest of this guide shows you how to compete in whichever market you choose."
+    },
+    {
       "slug": "navigating-japanese-healthcare-foreign-residents",
       "title": "See a Doctor Without the Stress: Navigating Japanese Healthcare as a Foreign Resident",
       "subtitle": "Know exactly where to go, what to say, what to bring and how to keep the bill under control, from a head cold to a hospital stay.",
