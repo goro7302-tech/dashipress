@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "slug": "seto-inland-sea-island-hopping-ferry-bicycle",
+      "title": "Islands, Art and Bridges: A 7-Day Seto Inland Sea Itinerary by Ferry and Bicycle",
+      "subtitle": "A day-by-day route through Naoshima, Teshima and the smaller islands, finishing with the Shimanami Kaido cycle crossing, with the booking, timetable and luggage logistics that make it work without a car.",
+      "category": "Travel",
+      "tags": [
+        "Seto Inland Sea",
+        "Naoshima",
+        "Teshima",
+        "Shimanami Kaido",
+        "cycling",
+        "ferries",
+        "itinerary",
+        "Shikoku",
+        "Hiroshima",
+        "off the beaten path"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 18,
+      "publishedAt": "2026-12-20",
+      "cover": {
+        "emoji": "⛴️",
+        "hue": 195
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "Why the Inland Sea, and How This Route Works",
+        "Before You Go: Timing, Bookings and the Ferry Mindset",
+        "Days 1–3: Naoshima and Teshima, the Art Islands",
+        "Day 4: Choose Your Island: Megijima and Ogijima, or Shodoshima",
+        "Day 5: Takamatsu Udon and the Crossing to Onomichi",
+        "Days 6–7: The Shimanami Kaido by Bicycle",
+        "Toolkit: Phrases, Checklists and Plan B"
+      ],
+      "previewMarkdown": "## Why the Inland Sea, and How This Route Works\n\nThe Seto Inland Sea (瀬戸内海, *Setonaikai*) is the stretch of calm water between Honshu, Shikoku and Kyushu. It holds hundreds of islands, and some of them are only a short ferry ride from a bullet-train station. Yet most first-time visitors pass straight over them on the way from Osaka to Hiroshima.\n\nThis guide links the region's two best experiences into one car-free week:\n\n- **The art islands.** Naoshima and Teshima, plus your choice of smaller islands, have world-class contemporary art set inside fishing villages and terraced hills.\n- **The Shimanami Kaido** (しまなみ海道). This chain of bridges between Onomichi in Hiroshima Prefecture and Imabari in Ehime Prefecture has a dedicated cycling route across six islands.\n\n### The shape of the week\n\n| Day | Base | Highlight |\n|---|---|---|\n| 1 | Naoshima | Arrive via Okayama and Uno Port; Miyanoura village |\n| 2 | Naoshima | Chichu Art Museum, Art House Project |\n| 3 | Teshima or Takamatsu | Teshima Art Museum by e-bike |\n| 4 | Takamatsu | Megijima & Ogijima, or Shodoshima |\n| 5 | Onomichi | Udon morning, train to Onomichi, temple walk |\n| 6 | Setoda or Omishima | Cycle the northern half of Shimanami |\n| 7 | Imabari / Matsuyama | Cycle the big bridges, onward travel |\n\n### Three rules that make this trip work\n\n1. **The ferry timetable is your real itinerary.** On small islands, the last boat (最終便, *saishūbin*) can leave in the late afternoon. Plan each day backwards from it.\n2. **Closing days decide your order.** Many island museums share a weekly closing day (休館日, *kyūkanbi*). Arriving on that day can wipe out your main reason for being there.\n3. **Travel light, forward the rest.** Luggage forwarding (宅配便, *takuhaibin*) lets you send a suitcase ahead to a later hotel. You then island-hop and cycle with a daypack.\n\nThe full guide covers each day in detail: which port to use and why, how timed museum bookings work, where to sleep when Naoshima is full, how one-way bike rental (乗り捨て, *norisute*) works on the Shimanami Kaido, and what to do when wind cancels your ferry. It ends with a phrase sheet and a packing checklist."
+    },
+    {
       "slug": "hired-in-japan-foreign-professional-job-search",
       "title": "Hired in Japan: The Foreign Professional's Job-Search Playbook",
       "subtitle": "Write a proper rirekisho and shokumu keirekisho, work with recruiters, pass multi-round interviews, and read a Japanese job offer line by line before you sign.",
