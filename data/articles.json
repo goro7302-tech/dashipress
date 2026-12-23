@@ -1,6 +1,59 @@
 {
   "articles": [
     {
+      "slug": "keigo-polite-japanese-adult-learners",
+      "title": "Polite Without Panic: Keigo for Adult Learners of Japanese",
+      "subtitle": "Learn the small core of honorific Japanese you need to speak, the larger set you need to understand, and ready-made scripts for shops, phone calls, emails and workplaces.",
+      "category": "Language & Culture",
+      "tags": [
+        "keigo",
+        "Japanese language",
+        "politeness",
+        "social norms",
+        "adult learners",
+        "speaking practice",
+        "Japanese etiquette"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 19,
+      "publishedAt": "2026-12-23",
+      "cover": {
+        "emoji": "🙇",
+        "hue": 212
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "Why Keigo Feels Hard (and Why It's Smaller Than You Think)",
+        "Uchi and Soto: Who Gets Raised, Who Gets Lowered",
+        "The Core Verb Table: 20 Verbs That Do Most of the Work",
+        "Three Formulas That Cover Everything Else",
+        "Cushion Words: The Secret to Sounding Polite",
+        "Scripts for Real Situations",
+        "Mistakes Natives Notice (and Ones They Forgive)",
+        "A 4-Week Keigo Practice Plan and Cheat Sheet"
+      ],
+      "previewMarkdown": "## Why Keigo Feels Hard (and Why It's Smaller Than You Think)\n\nMost adult learners hit the same wall. You can order food, chat with a tutor and follow a slow conversation. Then you call a clinic, walk into a department store or read a message from a landlord, and the Japanese suddenly sounds like a different language. Verbs you know disappear and are replaced by words like *irassharu*, *mairu* and *uketamawaru*.\n\nThat is **keigo** (敬語, 'respect language'). It is not a separate language. It is a set of substitutions and patterns layered on top of the Japanese you already know.\n\n### The three layers you actually need\n\n- **Teineigo (丁寧語, polite language):** the *desu/masu* forms. This is your default with anyone you don't know well.\n- **Sonkeigo (尊敬語, respectful language):** raises the *other person's* actions. 'The manager is coming' becomes *irasshaimasu* instead of *kimasu*.\n- **Kenjōgo (謙譲語, humble language):** lowers *your own* actions toward someone. 'I'll go' becomes *mairimasu* or *ukagaimasu* instead of *ikimasu*.\n\nJapan's official language-policy guidelines split keigo into five categories, but for a learner these three, plus the polite prefixes *o-* and *go-*, cover almost everything.\n\n### The key insight: listen at level 3, speak at level 2\n\nAs a foreign adult, you are not expected to produce keigo like a hotel concierge. What you need is:\n\n1. **Clean, consistent *desu/masu*.** This alone carries you through most interactions.\n2. **About ten humble verbs** for talking about yourself.\n3. **Five or six cushion phrases** that soften requests and refusals.\n4. **Recognition** of the respectful verbs staff and officials will use *about you*.\n\nIn other words, you should understand far more keigo than you produce. Staff will use sonkeigo toward you; you can answer in polite *desu/masu* and a few humble verbs, and you will sound careful and respectful.\n\n### One phrase to start using today\n\nReplace *~te kudasai* ('please do') with **~te itadakemasu ka** ('could I have you do...?'). For example: *Mō ichido itte itadakemasu ka?* ('Could you say that once more?'). It works on the phone, at counters and at work, and it instantly raises your register.",
+      "faq": [
+        {
+          "question": "What are the three main types of keigo in Japanese?",
+          "answer": "Teineigo is polite desu/masu language, your default with people you don't know well. Sonkeigo is respectful language that raises the other person's actions, such as irasshaimasu for 'is coming'. Kenjōgo is humble language that lowers your own actions, such as mairimasu for 'I'll go'."
+        },
+        {
+          "question": "Do foreign learners need to speak perfect keigo?",
+          "answer": "No. Adult learners mainly need clean, consistent desu/masu forms, around ten humble verbs for talking about themselves, a few cushion phrases, and the ability to recognize the respectful verbs staff will use toward them. The goal is to understand more keigo than you produce."
+        },
+        {
+          "question": "What is the difference between sonkeigo and kenjōgo?",
+          "answer": "Sonkeigo raises the other person by using special verbs for their actions, like irassharu. Kenjōgo lowers yourself by using humble verbs for your own actions toward someone, like mairu or ukagau. Both show respect to the listener, but from opposite directions."
+        },
+        {
+          "question": "What is a simple way to make Japanese requests more polite?",
+          "answer": "Replace ~te kudasai ('please do') with ~te itadakemasu ka ('could I have you do...?'). For example, Mō ichido itte itadakemasu ka? means 'Could you say that once more?' It works on the phone, at counters and at work."
+        }
+      ]
+    },
+    {
       "slug": "seto-inland-sea-island-hopping-ferry-bicycle",
       "title": "Islands, Art and Bridges: A 7-Day Seto Inland Sea Itinerary by Ferry and Bicycle",
       "subtitle": "A day-by-day route through Naoshima, Teshima and the smaller islands, finishing with the Shimanami Kaido cycle crossing, with the booking, timetable and luggage logistics that make it work without a car.",
