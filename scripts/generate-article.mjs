@@ -45,7 +45,7 @@ const schema = {
   additionalProperties: false,
   required: [
     "slug", "title", "subtitle", "tags", "priceUsd", "readingMinutes",
-    "coverEmoji", "coverHue", "tableOfContents", "previewMarkdown", "fullMarkdown",
+    "coverEmoji", "coverHue", "tableOfContents", "previewMarkdown", "faq", "fullMarkdown",
   ],
   properties: {
     slug: { type: "string", description: "lowercase-kebab-case, unique, max 60 chars" },
@@ -58,6 +58,16 @@ const schema = {
     coverHue: { type: "integer", description: "0-359 HSL hue for the cover gradient" },
     tableOfContents: { type: "array", items: { type: "string" }, description: "5-8 section titles of the full guide" },
     previewMarkdown: { type: "string", description: "Free preview: the opening ~250-350 words. Must be genuinely useful on its own." },
+    faq: {
+      type: "array",
+      description: "4 questions a reader would type into a search engine or an AI assistant before buying, each answered in 1-3 plain sentences (under 70 words) that make sense on their own. Use only facts stated in the free preview, so the answers match what the page shows.",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["question", "answer"],
+        properties: { question: { type: "string" }, answer: { type: "string" } },
+      },
+    },
     fullMarkdown: { type: "string", description: "The complete guide in Markdown, including the preview as its opening." },
   },
 };
@@ -129,6 +139,7 @@ const entry = {
   checkoutUrl: "",
   tableOfContents: g.tableOfContents,
   previewMarkdown: g.previewMarkdown,
+  faq: (g.faq || []).filter((f) => f?.question && f?.answer).slice(0, 6),
 };
 
 const full = `# ${g.title}\n\n*${g.subtitle}*\n\n${g.fullMarkdown}\n\n---\n\n© ${new Date().getFullYear()} Dashi Press. For personal use only. This guide was drafted with AI assistance and is general information, not professional advice.\n`;

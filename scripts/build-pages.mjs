@@ -1,6 +1,6 @@
 // Builds the static, search-engine-readable pages from data/articles.json:
 //   - guides/<slug>/index.html for every guide (title, description, preview text, price,
-//     canonical link, social-share tags and structured data already in the HTML)
+//     canonical link, social-share tags, an FAQ section and structured data already in the HTML)
 //   - the guide list on the home page (index.html, between the guides:start/end markers)
 //   - the listening practice pages under listen/ (build-listen.mjs)
 //   - sitemap.xml
@@ -83,6 +83,16 @@ async function guidePage(a, all, scenes = []) {
       availability: checkout ? "https://schema.org/InStock" : "https://schema.org/PreOrder",
     },
   };
+  const faq = (a.faq || []).filter((f) => f && f.question && f.answer);
+  const faqLd = faq.length && {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  };
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -101,7 +111,7 @@ async function guidePage(a, all, scenes = []) {
     extra: `<meta property="article:published_time" content="${esc(day(a.publishedAt))}">
 ${jsonLd(product)}
 ${jsonLd(breadcrumb)}
-`,
+${faqLd ? `${jsonLd(faqLd)}\n` : ""}`,
   })}
 <body>
 ${header}
@@ -121,7 +131,12 @@ ${header}
       <a class="btn" ${checkout ? `href="${esc(checkout)}" rel="noopener"` : 'aria-disabled="true"'}>${checkout ? "Get the full guide" : "Coming soon"}</a>
       <p class="note">Secure checkout by our payment partner. Taxes calculated at checkout. 14-day refund if the guide isn't useful to you.${a.aiAssisted ? " This guide was drafted with AI assistance." : ""}</p>
     </section>
-${practice.length ? `    <section class="more">
+${faq.length ? `    <section class="more faq">
+      <h2>Common questions</h2>${faq.map((f) => `
+      <h3>${esc(f.question)}</h3>
+      <p>${esc(f.answer)}</p>`).join("")}
+    </section>
+` : ""}${practice.length ? `    <section class="more">
       <h2>Practice the Japanese out loud</h2>
       <p class="note">Free listening practice: hear the scene in polite and everyday Japanese, with furigana and English.</p>
       <ul>${practice.map((s) => `
