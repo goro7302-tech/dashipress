@@ -1,0 +1,164 @@
+{
+  "polite-01.mp3": {
+    "text": "いらっしゃいませ。何名様ですか？",
+    "say": "いらっしゃいませ。何名様ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-02.mp3": {
+    "text": "二人です。",
+    "say": "二人です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-03.mp3": {
+    "text": "こちらのお席へどうぞ。",
+    "say": "こちらのお席へどうぞ。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-04.mp3": {
+    "text": "お冷です。お決まりになりましたら、こちらのボタンでお呼びください。",
+    "say": "お冷です。お決まりになりましたら、こちらのボタンでお呼びください。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-05.mp3": {
+    "text": "すみません、注文お願いします。",
+    "say": "すみません、注文お願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-06.mp3": {
+    "text": "日替わり定食を二つお願いします。",
+    "say": "日替わり定食を二つお願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-07.mp3": {
+    "text": "ご飯の大盛りは無料ですが、いかがなさいますか？",
+    "say": "ご飯の大盛りは無料ですが、いかがなさいますか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-08.mp3": {
+    "text": "普通でお願いします。",
+    "say": "普通でお願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-09.mp3": {
+    "text": "かしこまりました。少々お待ちください。",
+    "say": "かしこまりました。少々お待ちください。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-10.mp3": {
+    "text": "ラストオーダーのお時間ですが、ご注文はよろしいですか？",
+    "say": "ラストオーダーのお時間ですが、ご注文はよろしいですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-11.mp3": {
+    "text": "大丈夫です。お会計お願いします。",
+    "say": "大丈夫です。お会計お願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-12.mp3": {
+    "text": "お会計はご一緒でよろしいですか？",
+    "say": "お会計はご一緒でよろしいですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-13.mp3": {
+    "text": "別々でお願いします。",
+    "say": "別々でお願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-14.mp3": {
+    "text": "ありがとうございました。またお越しくださいませ。",
+    "say": "ありがとうございました。またお越しくださいませ。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "casual-01.mp3": {
+    "text": "いらっしゃいー！何名さまですかー？",
+    "say": "いらっしゃいー！何名さまですかー？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-02.mp3": {
+    "text": "二人で。",
+    "say": "二人で。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-03.mp3": {
+    "text": "カウンターでも大丈夫ですか？",
+    "say": "カウンターでも大丈夫ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-04.mp3": {
+    "text": "全然大丈夫です。",
+    "say": "全然大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-05.mp3": {
+    "text": "すみませーん！",
+    "say": "すみませーん！",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-06.mp3": {
+    "text": "はーい、ただいまー！",
+    "say": "はーい、ただいまー！",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-07.mp3": {
+    "text": "とりあえず生二つで。",
+    "say": "とりあえず生二つで。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-08.mp3": {
+    "text": "あと、枝豆と唐揚げ。",
+    "say": "あと、枝豆と唐揚げ。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-09.mp3": {
+    "text": "生二つ、枝豆、唐揚げですね。喜んでー！",
+    "say": "生二つ、枝豆、唐揚げですね。喜んでー！",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-10.mp3": {
+    "text": "すみません、お会計お願いしまーす。",
+    "say": "すみません、お会計お願いしまーす。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-11.mp3": {
+    "text": "ご一緒で大丈夫ですか？",
+    "say": "ご一緒で大丈夫ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-12.mp3": {
+    "text": "あ、別々で。",
+    "say": "あ、別々で。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-13.mp3": {
+    "text": "ありがとうございましたー！",
+    "say": "ありがとうございましたー！",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  }
+}
