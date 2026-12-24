@@ -1,7 +1,7 @@
 // Offline support for the listening pages. Pages: network first, then cache.
 // Everything else under /listen/ (script, styles, audio, icons): cache first.
-const CACHE = "dashi-listen-v1";
-const SHELL = ["/listen/", "/listen/listen.js", "/listen/listen.css", "/store.css", "/store.js", "/config.js", "/favicon.svg"];
+const CACHE = "dashi-listen-v2";
+const SHELL = ["/listen/", "/listen/listen.js", "/listen/quiz.js", "/listen/listen.css", "/store.css", "/store.js", "/config.js", "/favicon.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

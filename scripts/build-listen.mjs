@@ -2,7 +2,11 @@
 //   - listen/index.html            the scene list (free scenes link to their player)
 //   - listen/<slug>/index.html     one player page per free scene, with the full script in the
 //                                  HTML so search engines can read it
-// Audio lives at listen/audio/<slug>/<version>-<NN>.mp3 (NN = line number from 01). A version
+//   - listen/<quiz slug>/index.html the guessing quiz (data/listen/quiz.json): hear a short
+//                                  conversation without subtitles, pick what the key phrase means,
+//                                  then see the subtitles and why. Only free words are in the data.
+// Audio lives at listen/audio/<slug>/<version>-<NN>.mp3 (NN = line number from 01); quiz audio at
+// listen/audio/<quiz slug>/<word slug>/<q1|q2|q3>-<NN>.mp3. A version
 // only uses that audio when every one of its lines has a file; until then the player falls
 // back to the device's Japanese voice. make-audio.mjs creates the files.
 // Usage: node build-listen.mjs   (build-pages.mjs also runs this)
@@ -21,6 +25,16 @@ export async function loadScenes() {
   const data = JSON.parse(await readFile(path.join(root, "data/listen/scenes.json"), "utf8"));
   return { pack: data.pack || {}, scenes: [...data.scenes].sort((a, b) => a.number - b.number) };
 }
+
+// The guessing quiz. Words that are not free carry no script (this repository is public).
+export async function loadQuiz() {
+  const data = JSON.parse(await readFile(path.join(root, "data/listen/quiz.json"), "utf8").catch(() => "null"));
+  if (!data) return null;
+  return { pack: data.pack || {}, words: [...data.words].sort((a, b) => a.number - b.number) };
+}
+export const quizPath = (q) => `/listen/${encodeURIComponent(q.pack.slug)}/`;
+export const quizAudioDir = (q, w) => `listen/audio/${q.pack.slug}/${w.slug}`;
+export const quizAudioPath = (q, w, version, i) => `/${quizAudioDir(q, w)}/${version}-${String(i + 1).padStart(2, "0")}.mp3`;
 
 export const scenePath = (s) => `/listen/${encodeURIComponent(s.slug)}/`;
 export const sceneUrl = (s) => `${SITE}${scenePath(s)}`;
@@ -48,8 +62,8 @@ export function scenesForGuide(scenes, slug) {
   return scenes.filter((s) => s.free && (s.relatedGuides || []).includes(slug));
 }
 
-export function listenUrls(scenes) {
-  return [`${SITE}/listen/`, ...scenes.filter((s) => s.free).map(sceneUrl)];
+export function listenUrls(scenes, quiz) {
+  return [`${SITE}/listen/`, ...scenes.filter((s) => s.free).map(sceneUrl), ...(quiz ? [`${SITE}${quizPath(quiz)}`] : [])];
 }
 
 const head = ({ title, description, url, extra = "" }) => `<!DOCTYPE html>
@@ -97,7 +111,7 @@ const requestBox = `<section class="listen-request">
     <a class="btn" data-request href="mailto:hello@dashipress.com?subject=Scene%20request">Request a scene</a>
   </section>`;
 
-function indexPage(scenes, pack, articles) {
+function indexPage(scenes, pack, articles, quiz) {
   const url = `${SITE}/listen/`;
   const free = scenes.filter((s) => s.free);
   const locked = scenes.filter((s) => !s.free);
@@ -142,6 +156,7 @@ ${header}
   <h2 class="listen-h">Free scenes</h2>
   <div class="grid">${free.map(freeCard).join("")}
   </div>
+${quiz ? quizCard(quiz) : ""}
   <h2 class="listen-h">${esc(pack.name || "More scenes")}</h2>
   <p class="listen-lead">${pack.checkoutUrl ? `Seven more everyday scenes. <a href="${esc(pack.checkoutUrl)}" rel="noopener">Get the pack</a>.` : "Seven more everyday scenes are being recorded now."}</p>
   <div class="grid">${locked.map(lockedCard).join("")}
@@ -259,14 +274,170 @@ ${footer()}
 `;
 }
 
+// ---- the guessing quiz ----
+const quizQuestions = (quiz) => quiz.words.filter((w) => w.free && w.versions).flatMap((w) =>
+  Object.entries(w.versions).map(([key, v]) => ({ w, key, v })));
+
+const quizCard = (quiz) => {
+  const n = quizQuestions(quiz).length;
+  return `
+  <h2 class="listen-h">Listening quiz</h2>
+  <div class="grid">
+      <a class="card scene" href="${quizPath(quiz)}">
+        <div class="cover" style="background: linear-gradient(135deg, hsl(35 80% 82%), hsl(75 55% 70%));" aria-hidden="true">❓</div>
+        <div class="body">
+          <span class="chip">Free</span>
+          <h2>${esc(quiz.pack.name)}</h2>
+          <p lang="ja" class="ja-title">${esc(quiz.pack.nameJa)}</p>
+          <p>${esc(quiz.pack.about)}</p>
+          <div class="meta"><span>${n} questions</span><span class="price">Play</span></div>
+        </div>
+      </a>
+  </div>`;
+};
+
+// Audio for one question counts only when every line has a file made from its current text.
+async function quizAudio(quiz) {
+  const out = {};
+  for (const w of quiz.words.filter((x) => x.free && x.versions)) {
+    const dir = path.join(root, quizAudioDir(quiz, w));
+    const manifest = JSON.parse(await readFile(path.join(dir, "manifest.json"), "utf8").catch(() => "{}"));
+    for (const [key, v] of Object.entries(w.versions)) {
+      const ok = await Promise.all(v.lines.map(async (l, i) => {
+        const file = quizAudioPath(quiz, w, key, i);
+        return manifest[path.basename(file)]?.text === plainText(l.ja) && exists(path.join(root, file));
+      }));
+      out[`${w.slug}/${key}`] = ok.every(Boolean);
+    }
+  }
+  return out;
+}
+
+async function quizPage(quiz, scenes) {
+  const url = `${SITE}${quizPath(quiz)}`;
+  const qs = quizQuestions(quiz);
+  const audio = await quizAudio(quiz);
+  const locked = quiz.words.filter((w) => !w.free);
+  const data = {
+    slug: quiz.pack.slug,
+    questions: qs.map(({ w, key, v }) => {
+      const has = audio[`${w.slug}/${key}`];
+      return {
+        id: `${w.slug}/${key}`,
+        answer: v.quiz.answer,
+        audio: has,
+        lines: v.lines.map((l, i) => ({ s: l.s, text: plainText(l.ja), src: has ? quizAudioPath(quiz, w, key, i) : "" })),
+      };
+    }),
+  };
+  const lineHtml = (l, i) => `
+            <li class="line" data-i="${i}" data-s="${esc(l.s)}">
+              <button class="line-play" type="button" aria-label="Play line ${i + 1}">▶</button>
+              <div class="line-text">
+                <span class="who">${esc(l.role)}</span>
+                <p class="ja" lang="ja">${rubyHtml(l.ja)}</p>
+                <p class="en">${esc(l.en)}${l.note ? ` <span class="en-note">${esc(l.note)}</span>` : ""}</p>
+              </div>
+            </li>`;
+  const question = ({ w, key, v }, n) => `
+      <section class="q" data-q="${n}" id="q-${esc(w.slug)}-${esc(key)}">
+        <p class="q-count">Question ${n + 1} of ${qs.length}</p>
+        <p class="q-word" lang="ja">${rubyHtml(w.word)}</p>
+        <p class="about">${esc(v.about)}</p>
+        <div class="q-listen">
+          <button type="button" class="btn" data-q-play>▶ Play the conversation</button>
+          <button type="button" class="ctl" data-speed aria-label="Playback speed">1×</button>
+        </div>
+        <button type="button" class="q-peek" data-peek>Can't play it? Read the Japanese instead</button>
+        <h2 class="q-question">${esc(v.quiz.question)}</h2>
+        <ol class="choices">${v.quiz.choices.map((c, i) => `
+          <li><button type="button" class="choice" data-c="${i}"${i === v.quiz.answer ? " data-right" : ""}>${esc(c)}</button></li>`).join("")}
+        </ol>
+        <div class="reveal">
+          <p class="verdict" data-verdict></p>
+          <p class="meaning">Here it means: <strong>${esc(v.meaning)}</strong></p>
+        </div>
+        <div class="transcript">
+          <ol class="lines">${v.lines.map(lineHtml).join("")}
+          </ol>
+        </div>
+        <div class="reveal">
+          <p class="explain">${esc(v.quiz.explain)}</p>
+          <button type="button" class="btn" data-next>${n + 1 < qs.length ? "Next question" : "See your score"}</button>
+        </div>
+      </section>`;
+  const title = `${quiz.pack.name} (${quiz.pack.nameJa}): Japanese listening quiz | ${BRAND}`;
+  const description = `${quiz.pack.about} Free Japanese listening quiz: ${qs.length} short conversations.`;
+  const crumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Listening", item: `${SITE}/listen/` },
+      { "@type": "ListItem", position: 2, name: quiz.pack.name, item: url },
+    ],
+  };
+  return `${head({ title, description, url, extra: `${jsonLd(crumb)}\n` })}
+<body class="player-page quiz-page">
+${header}
+<main id="main">
+  <article class="post scene-post">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/listen/">Listening</a> › Quiz</nav>
+    <span class="chip">Free quiz</span>
+    <h1>${esc(quiz.pack.name)}</h1>
+    <p class="sub" lang="ja">${esc(quiz.pack.nameJa)}</p>
+    <p class="note">${esc(quiz.pack.about)}</p>
+
+    <div class="quiz" data-quiz>
+      <div class="toggles" role="group" aria-label="After you answer, show">
+        <label><input type="checkbox" data-toggle="furi" checked> Furigana</label>
+        <label><input type="checkbox" data-toggle="en" checked> English</label>
+      </div>
+      <p class="voice-note" data-voice-note hidden>Audio for this question is on its way. Until then you hear your device's built-in Japanese voice.</p>
+${qs.map(question).join("")}
+      <section class="quiz-done" data-done hidden>
+        <h2 data-score></h2>
+        <p>The same words come back in real life with a different meaning every time. Listen for what comes before and after them.</p>
+        <button type="button" class="btn" data-again>Try again</button>
+      </section>${Object.values(audio).some(Boolean) ? `
+      <p class="voice-credit">Voices are AI-generated with Google Cloud Text-to-Speech.</p>` : ""}
+    </div>
+${locked.length ? `
+    <section class="more">
+      <h2>More words</h2>
+      <p class="note">${quiz.pack.checkoutUrl ? `<a href="${esc(quiz.pack.checkoutUrl)}" rel="noopener">Get the full quiz</a> for these words.` : "These words are coming soon."}</p>
+      <ul class="locked-words">${locked.map((w) => `
+        <li><span lang="ja">${esc(plainText(w.word))}</span> <span class="price">${w.questions} questions</span></li>`).join("")}
+      </ul>
+    </section>` : ""}
+    <section class="more">
+      <h2>Listen to a whole scene</h2>
+      <ul>${scenes.filter((s) => s.free).map((o) => `
+        <li><a href="${scenePath(o)}">${esc(o.title)}</a> <span class="price" lang="ja">${esc(o.titleJa)}</span></li>`).join("")}
+        <li><a href="/listen/">All scenes</a></li>
+      </ul>
+    </section>
+    ${requestBox}
+  </article>
+</main>
+${footer()}
+<script type="application/json" id="quiz-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
+<script src="/listen/listen.js"></script>
+<script src="/listen/quiz.js"></script>
+</body>
+</html>
+`;
+}
+
 export async function buildListen(articles) {
   articles ??= await loadArticles();
   const { pack, scenes } = await loadScenes();
+  const quiz = await loadQuiz();
   const dir = path.join(root, "listen");
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, "index.html"), indexPage(scenes, pack, articles));
+  await writeFile(path.join(dir, "index.html"), indexPage(scenes, pack, articles, quiz));
   // Scene pages: one per free scene; remove pages of scenes that are no longer free or gone.
   const keep = new Set(scenes.filter((s) => s.free).map((s) => s.slug));
+  if (quiz) keep.add(quiz.pack.slug);
   const fixed = new Set(["audio", "icons"]);
   for (const d of await readdir(dir, { withFileTypes: true })) {
     if (d.isDirectory() && !fixed.has(d.name) && !keep.has(d.name)) await rm(path.join(dir, d.name), { recursive: true, force: true });
@@ -275,7 +446,11 @@ export async function buildListen(articles) {
     await mkdir(path.join(dir, s.slug), { recursive: true });
     await writeFile(path.join(dir, s.slug, "index.html"), await scenePage(s, scenes, articles));
   }
-  console.log(`Built the listening page and ${keep.size} scene pages`);
+  if (quiz) {
+    await mkdir(path.join(dir, quiz.pack.slug), { recursive: true });
+    await writeFile(path.join(dir, quiz.pack.slug, "index.html"), await quizPage(quiz, scenes));
+  }
+  console.log(`Built the listening page, ${scenes.filter((s) => s.free).length} scene pages${quiz ? " and the quiz page" : ""}`);
   return scenes;
 }
 
