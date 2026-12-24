@@ -52,7 +52,7 @@
             { "s": "B", "role": "Clerk", "ja": "はい、どうぞー。", "en": "Go ahead." },
             { "s": "B", "role": "Clerk", "ja": "レシートいいですか？", "en": "No receipt, right?", "note": "いい here means \"okay without it\"." },
             { "s": "A", "role": "Customer", "ja": "あ、いいです。", "en": "Yeah, no thanks." },
-            { "s": "B", "role": "Clerk", "ja": "ありがとうございましたー", "en": "Thanks!", "note": "A worn-down ありがとうございました." }
+            { "s": "B", "role": "Clerk", "ja": "どうもー", "en": "Thanks!", "note": "A worn-down ありがとうございました." }
           ]
         }
       }
