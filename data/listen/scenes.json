@@ -23,14 +23,14 @@
             { "s": "A", "role": "Customer", "ja": "はい、お{願|ねが}いします。", "en": "Yes, please." },
             { "s": "B", "role": "Clerk", "ja": "お{箸|はし}はおつけしますか？", "en": "Would you like chopsticks with that?" },
             { "s": "A", "role": "Customer", "ja": "{一膳|いちぜん}お{願|ねが}いします。", "en": "One pair, please." },
-            { "s": "B", "role": "Clerk", "ja": "{袋|ふくろ}はご{利用|りよう}ですか？", "en": "Do you need a bag?" },
+            { "s": "B", "role": "Clerk", "ja": "レジ{袋|ぶくろ}はご{利用|りよう}ですか？", "en": "Do you need a bag?" },
             { "s": "A", "role": "Customer", "ja": "いえ、{大丈夫|だいじょうぶ}です。", "en": "No, I'm fine, thank you." },
             { "s": "B", "role": "Clerk", "ja": "ポイントカードはお{持|も}ちですか？", "en": "Do you have a point card?" },
             { "s": "A", "role": "Customer", "ja": "いえ、{持|も}っていないです。", "en": "No, I don't." },
-            { "s": "B", "role": "Clerk", "ja": "お{会計|かいけい}、{八百六十四円|はっぴゃくろくじゅうよえん}です。", "en": "Your total is 864 yen." },
+            { "s": "B", "role": "Clerk", "ja": "お{会計|かいけい}、{864円|はっぴゃくろくじゅうよえん}です。", "en": "Your total is 864 yen." },
             { "s": "A", "role": "Customer", "ja": "カードでお{願|ねが}いします。", "en": "By card, please." },
             { "s": "B", "role": "Clerk", "ja": "こちらにタッチをお{願|ねが}いします。", "en": "Please tap your card here." },
-            { "s": "B", "role": "Clerk", "ja": "レシートはご{利用|りよう}ですか？", "en": "Would you like your receipt?" },
+            { "s": "B", "role": "Clerk", "ja": "レシートはご{入用|いりよう}ですか？", "en": "Would you like your receipt?" },
             { "s": "A", "role": "Customer", "ja": "{大丈夫|だいじょうぶ}です。", "en": "No, thank you.", "note": "大丈夫 here means \"I'm fine without it\"." },
             { "s": "B", "role": "Clerk", "ja": "ありがとうございました。", "en": "Thank you very much." }
           ]
@@ -38,21 +38,21 @@
         "casual": {
           "about": "The same clerk and customer, but the fast, worn-down way busy clerks really talk, with short replies from a regular.",
           "lines": [
-            { "s": "B", "role": "Clerk", "ja": "しゃーせー。", "en": "'Lo!", "note": "A worn-down いらっしゃいませ." },
-            { "s": "B", "role": "Clerk", "ja": "{温|あたた}めますー？", "en": "Heat it up?" },
+            { "s": "B", "role": "Clerk", "ja": "いらっしゃい。", "en": "'Lo!", "note": "A worn-down いらっしゃいませ." },
+            { "s": "B", "role": "Clerk", "ja": "{温|あたた}めます？", "en": "Heat it up?" },
             { "s": "A", "role": "Customer", "ja": "あ、お{願|ねが}いします。", "en": "Oh, yeah, please." },
             { "s": "B", "role": "Clerk", "ja": "お{箸|はし}いります？", "en": "Chopsticks?" },
             { "s": "A", "role": "Customer", "ja": "あ、{一|ひと}つで。", "en": "Just one." },
             { "s": "B", "role": "Clerk", "ja": "{袋|ふくろ}いります？", "en": "Need a bag?" },
             { "s": "A", "role": "Customer", "ja": "あ、{大丈夫|だいじょうぶ}です。", "en": "Nah, I'm good." },
-            { "s": "B", "role": "Clerk", "ja": "ポイントカードは？", "en": "Point card?" },
+            { "s": "B", "role": "Clerk", "ja": "ポイントカードあります？", "en": "Point card?" },
             { "s": "A", "role": "Customer", "ja": "ないです。", "en": "Don't have one." },
             { "s": "B", "role": "Clerk", "ja": "{864円|はっぴゃくろくじゅうよえん}になりまーす。", "en": "That'll be 864." },
             { "s": "A", "role": "Customer", "ja": "{Suica|すいか}で。", "en": "Suica.", "note": "Suica is a train card that also pays in shops." },
             { "s": "B", "role": "Clerk", "ja": "はい、どうぞー。", "en": "Go ahead." },
             { "s": "B", "role": "Clerk", "ja": "レシートいいですか？", "en": "No receipt, right?", "note": "いい here means \"okay without it\"." },
             { "s": "A", "role": "Customer", "ja": "あ、いいです。", "en": "Yeah, no thanks." },
-            { "s": "B", "role": "Clerk", "ja": "あざっしたー。", "en": "Thanks!", "note": "A worn-down ありがとうございました." }
+            { "s": "B", "role": "Clerk", "ja": "ありがとうございましたー", "en": "Thanks!", "note": "A worn-down ありがとうございました." }
           ]
         }
       }
@@ -90,7 +90,7 @@
         "casual": {
           "about": "A lively izakaya worker and a customer out with a friend. Casual, loud and quick.",
           "lines": [
-            { "s": "B", "role": "Staff", "ja": "いらっしゃいませー！{何名|なんめい}さまですかー？", "en": "Hi there! How many?" },
+            { "s": "B", "role": "Staff", "ja": "いらっしゃいー！{何名|なんめい}さまですかー？", "en": "Hi there! How many?" },
             { "s": "A", "role": "Customer", "ja": "{二人|ふたり}で。", "en": "Two of us." },
             { "s": "B", "role": "Staff", "ja": "カウンターでも{大丈夫|だいじょうぶ}ですか？", "en": "Is the counter okay?" },
             { "s": "A", "role": "Customer", "ja": "{全然|ぜんぜん}{大丈夫|だいじょうぶ}です。", "en": "Totally fine." },
