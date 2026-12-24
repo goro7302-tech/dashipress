@@ -1,7 +1,7 @@
 name: Dashi Press — make listening audio
 
 # Run by hand (Actions > "Dashi Press — make listening audio" > Run workflow) after editing the
-# scene scripts in data/listen/scenes.json. Only new or changed lines are sent to Google, and the
+# scene scripts in data/listen/scenes.json or the quiz in data/listen/quiz.json. Only new or changed lines are sent to Google, and the
 # audio comes back as a pull request to listen to before it goes live.
 # Needs the repository secret GOOGLE_TTS_API_KEY (a Google Cloud API key limited to the
 # Text-to-Speech API).
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       scene:
-        description: 'One scene only (slug, e.g. restaurant). Leave empty for all free scenes.'
+        description: 'One scene only (slug, e.g. restaurant), or same-word-different-meaning for the quiz. Leave empty for all free scenes and the quiz.'
         required: false
         default: ''
       male_voice:

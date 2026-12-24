@@ -1,0 +1,292 @@
+{
+  "pack": {
+    "slug": "same-word-different-meaning",
+    "name": "Same Word, Different Meaning",
+    "nameJa": "同じ言葉、違う意味",
+    "mode": "quiz",
+    "about": "Listen without subtitles, guess what the key phrase means, then see the subtitles and why.",
+    "checkoutUrl": ""
+  },
+  "words": [
+    {
+      "slug": "daijoubu-desu",
+      "number": 1,
+      "free": true,
+      "word": "{大丈夫|だいじょうぶ}です",
+      "questions": 2,
+      "versions": {
+        "q1": {
+          "about": "At a convenience store register.",
+          "meaning": "refusal",
+          "lines": [
+            {
+              "s": "B",
+              "role": "Clerk",
+              "ja": "レジ{袋|ぶくろ}はご{利用|りよう}ですか？",
+              "en": "Would you like a bag?"
+            },
+            {
+              "s": "A",
+              "role": "Customer",
+              "ja": "あ、{大丈夫|だいじょうぶ}です。",
+              "en": "Oh, I'm fine."
+            },
+            {
+              "s": "B",
+              "role": "Clerk",
+              "ja": "かしこまりました。シール{貼|は}っておきますね。",
+              "en": "Certainly. I'll put a sticker on it."
+            }
+          ],
+          "quiz": {
+            "question": "What does the customer mean by 大丈夫です?",
+            "choices": [
+              "Yes, I'd like a bag.",
+              "No thanks, I don't need a bag.",
+              "I'm okay, don't worry about me."
+            ],
+            "answer": 1,
+            "explain": "After an offer, 大丈夫です means \"I'm fine without it\", a polite no. The sticker (stores put one on items that leave without a bag) confirms it."
+          }
+        },
+        "q2": {
+          "about": "Two coworkers moving a meeting.",
+          "meaning": "acceptance",
+          "lines": [
+            {
+              "s": "B",
+              "role": "Coworker",
+              "ja": "{来週|らいしゅう}の{会議|かいぎ}、{木曜|もくよう}の{三時|さんじ}に{変|か}えても{大丈夫|だいじょうぶ}ですか？",
+              "en": "Would it be okay to move next week's meeting to Thursday at three?"
+            },
+            {
+              "s": "A",
+              "role": "Coworker",
+              "ja": "はい、{大丈夫|だいじょうぶ}です。",
+              "en": "Yes, that's fine."
+            },
+            {
+              "s": "B",
+              "role": "Coworker",
+              "ja": "よかった。じゃあ、みんなに{連絡|れんらく}しておきますね。",
+              "en": "Great. I'll let everyone know, then."
+            }
+          ],
+          "quiz": {
+            "question": "What does he mean by 大丈夫です?",
+            "choices": [
+              "Thursday at three works for him.",
+              "He'd rather not change the time.",
+              "He's feeling okay now."
+            ],
+            "answer": 0,
+            "explain": "When someone asks \"Is it okay if…?\" (〜ても大丈夫ですか), 大丈夫です means \"yes, that's fine\". After an offer it means no; after an \"is it okay\" question it means yes."
+          }
+        }
+      }
+    },
+    {
+      "slug": "kekkou-desu",
+      "number": 2,
+      "free": true,
+      "word": "{結構|けっこう}です",
+      "questions": 2,
+      "versions": {
+        "q1": {
+          "about": "A salesperson at a department store counter.",
+          "meaning": "refusal",
+          "lines": [
+            {
+              "s": "B",
+              "role": "Salesperson",
+              "ja": "{今|いま}こちらのカードにご{入会|にゅうかい}いただくと、ポイントが{五倍|ごばい}になるんですが…。",
+              "en": "If you sign up for our card today, you get five times the points…"
+            },
+            {
+              "s": "A",
+              "role": "Customer",
+              "ja": "いえ、{結構|けっこう}です。",
+              "en": "No, thank you."
+            },
+            {
+              "s": "B",
+              "role": "Salesperson",
+              "ja": "{失礼|しつれい}いたしました。",
+              "en": "My apologies."
+            }
+          ],
+          "quiz": {
+            "question": "What does the customer mean by 結構です?",
+            "choices": [
+              "That sounds like a great deal.",
+              "No, thank you.",
+              "He'll sign up later."
+            ],
+            "answer": 1,
+            "explain": "In reply to an offer or a sales pitch, 結構です is a firm, polite no. It can sound a little cold, so many people say 大丈夫です instead."
+          }
+        },
+        "q2": {
+          "about": "At a city hall counter.",
+          "meaning": "acceptance",
+          "lines": [
+            {
+              "s": "A",
+              "role": "Resident",
+              "ja": "この{書類|しょるい}、コピーでもいいですか？",
+              "en": "Is a copy of this document okay?"
+            },
+            {
+              "s": "B",
+              "role": "Staff",
+              "ja": "はい、コピーで{結構|けっこう}です。",
+              "en": "Yes, a copy is fine."
+            },
+            {
+              "s": "A",
+              "role": "Resident",
+              "ja": "よかった。ありがとうございます。",
+              "en": "Oh good. Thank you."
+            }
+          ],
+          "quiz": {
+            "question": "What does the staff member mean by 結構です?",
+            "choices": [
+              "A copy is fine.",
+              "She needs the original.",
+              "She doesn't want the document."
+            ],
+            "answer": 0,
+            "explain": "〜で結構です means \"〜 is fine / acceptable\". You hear it a lot from staff in offices and shops. The で before it is the clue: it's approving something, not turning it down."
+          }
+        }
+      }
+    },
+    {
+      "slug": "ii-desu",
+      "number": 3,
+      "free": true,
+      "word": "いいです",
+      "questions": 2,
+      "versions": {
+        "q1": {
+          "about": "At a restaurant table.",
+          "meaning": "refusal",
+          "lines": [
+            {
+              "s": "B",
+              "role": "Server",
+              "ja": "お{水|みず}のおかわり、いかがですか？",
+              "en": "Would you like more water?"
+            },
+            {
+              "s": "A",
+              "role": "Customer",
+              "ja": "あ、いいです。ありがとうございます。",
+              "en": "Oh, I'm good. Thank you."
+            },
+            {
+              "s": "B",
+              "role": "Server",
+              "ja": "かしこまりました。",
+              "en": "Certainly."
+            }
+          ],
+          "quiz": {
+            "question": "What does the customer mean by いいです?",
+            "choices": [
+              "Yes, please refill it.",
+              "No, I'm good.",
+              "The water tastes good."
+            ],
+            "answer": 1,
+            "explain": "After いかがですか (\"would you like…?\"), いいです almost always means \"I'm good, no need\". To say yes, people say お願いします."
+          }
+        },
+        "q2": {
+          "about": "At a clothing store, getting trousers hemmed.",
+          "meaning": "acceptance",
+          "lines": [
+            {
+              "s": "B",
+              "role": "Staff",
+              "ja": "{裾|すそ}、この{長|なが}さでいいですか？",
+              "en": "Is this length okay for the hem?"
+            },
+            {
+              "s": "A",
+              "role": "Customer",
+              "ja": "はい、いいです。",
+              "en": "Yes, that's good."
+            },
+            {
+              "s": "B",
+              "role": "Staff",
+              "ja": "では、この{長|なが}さでお{直|なお}ししますね。",
+              "en": "Then I'll alter them to this length."
+            }
+          ],
+          "quiz": {
+            "question": "What does the customer mean by いいです?",
+            "choices": [
+              "That length is fine.",
+              "He wants them shorter.",
+              "He doesn't want them altered."
+            ],
+            "answer": 0,
+            "explain": "Answering \"Is this okay?\" (〜でいいですか), いいです means \"yes, that's fine\". The same words turned down the water at the restaurant. The question before it decides."
+          }
+        }
+      }
+    },
+    {
+      "slug": "sumimasen",
+      "number": 4,
+      "free": false,
+      "word": "すみません",
+      "questions": 3
+    },
+    {
+      "slug": "doumo",
+      "number": 5,
+      "free": false,
+      "word": "どうも",
+      "questions": 2
+    },
+    {
+      "slug": "chotto",
+      "number": 6,
+      "free": false,
+      "word": "ちょっと…",
+      "questions": 2
+    },
+    {
+      "slug": "kangaete-okimasu",
+      "number": 7,
+      "free": false,
+      "word": "{考|かんが}えておきます",
+      "questions": 2
+    },
+    {
+      "slug": "yabai",
+      "number": 8,
+      "free": false,
+      "word": "やばい",
+      "questions": 2
+    },
+    {
+      "slug": "bimyou",
+      "number": 9,
+      "free": false,
+      "word": "{微妙|びみょう}",
+      "questions": 2
+    },
+    {
+      "slug": "onegaishimasu",
+      "number": 10,
+      "free": false,
+      "word": "お{願|ねが}いします",
+      "questions": 2
+    }
+  ]
+}
