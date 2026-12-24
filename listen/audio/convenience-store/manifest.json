@@ -1,0 +1,182 @@
+{
+  "polite-01.mp3": {
+    "text": "いらっしゃいませ。",
+    "say": "いらっしゃいませ。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-02.mp3": {
+    "text": "こちら、温めますか？",
+    "say": "こちら、温めますか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-03.mp3": {
+    "text": "はい、お願いします。",
+    "say": "はい、お願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-04.mp3": {
+    "text": "お箸はおつけしますか？",
+    "say": "お箸はおつけしますか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-05.mp3": {
+    "text": "一膳お願いします。",
+    "say": "一膳お願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-06.mp3": {
+    "text": "レジ袋はご利用ですか？",
+    "say": "レジ袋はご利用ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-07.mp3": {
+    "text": "いえ、大丈夫です。",
+    "say": "いえ、大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-08.mp3": {
+    "text": "ポイントカードはお持ちですか？",
+    "say": "ポイントカードはお持ちですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-09.mp3": {
+    "text": "いえ、持っていないです。",
+    "say": "いえ、持っていないです。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-10.mp3": {
+    "text": "お会計、864円です。",
+    "say": "お会計、864円です。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-11.mp3": {
+    "text": "カードでお願いします。",
+    "say": "カードでお願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-12.mp3": {
+    "text": "こちらにタッチをお願いします。",
+    "say": "こちらにタッチをお願いします。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-13.mp3": {
+    "text": "レシートはご入用ですか？",
+    "say": "レシートはご入用ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-14.mp3": {
+    "text": "大丈夫です。",
+    "say": "大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-15.mp3": {
+    "text": "ありがとうございました。",
+    "say": "ありがとうございました。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "casual-01.mp3": {
+    "text": "いらっしゃい。",
+    "say": "いらっしゃい。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-02.mp3": {
+    "text": "温めます？",
+    "say": "温めます？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-03.mp3": {
+    "text": "あ、お願いします。",
+    "say": "あ、お願いします。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-04.mp3": {
+    "text": "お箸いります？",
+    "say": "お箸いります？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-05.mp3": {
+    "text": "あ、一つで。",
+    "say": "あ、一つで。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-06.mp3": {
+    "text": "袋いります？",
+    "say": "袋いります？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-07.mp3": {
+    "text": "あ、大丈夫です。",
+    "say": "あ、大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-08.mp3": {
+    "text": "ポイントカードあります？",
+    "say": "ポイントカードあります？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-09.mp3": {
+    "text": "ないです。",
+    "say": "ないです。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-10.mp3": {
+    "text": "864円になりまーす。",
+    "say": "864円になりまーす。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-11.mp3": {
+    "text": "Suicaで。",
+    "say": "Suicaで。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-12.mp3": {
+    "text": "はい、どうぞー。",
+    "say": "はい、どうぞー。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-13.mp3": {
+    "text": "レシートいいですか？",
+    "say": "レシートいいですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-14.mp3": {
+    "text": "あ、いいです。",
+    "say": "あ、いいです。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-15.mp3": {
+    "text": "どうもー",
+    "say": "どうもー",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "polite-01.mp3": {
+    "text": "まもなく、二番線に、快速、東京行きが参ります。",
+    "say": "まもなく、二番線に、快速、東京行きが参ります。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-02.mp3": {
+    "text": "危ないですから、黄色い線の内側までお下がりください。",
+    "say": "危ないですから、黄色い線の内側までお下がりください。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-03.mp3": {
+    "text": "ただいま、人身事故の影響で、上下線とも遅れが出ております。",
+    "say": "ただいま、人身事故の影響で、上下線とも遅れが出ております。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-04.mp3": {
+    "text": "すみません、新宿に行きたいんですが、何番線ですか？",
+    "say": "すみません、新宿に行きたいんですが、何番線ですか？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-05.mp3": {
+    "text": "新宿でしたら、四番線の中央線にお乗りください。",
+    "say": "新宿でしたら、四番線の中央線にお乗りください。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-06.mp3": {
+    "text": "乗り換えはありますか？",
+    "say": "乗り換えはありますか？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-07.mp3": {
+    "text": "いいえ、乗り換えなしで行けます。",
+    "say": "いいえ、乗り換えなしで行けます。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-08.mp3": {
+    "text": "今、どのくらい遅れていますか？",
+    "say": "今、どのくらい遅れていますか？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-09.mp3": {
+    "text": "十五分ほど遅れております。",
+    "say": "十五分ほど遅れております。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "polite-10.mp3": {
+    "text": "わかりました。ありがとうございます。",
+    "say": "わかりました。ありがとうございます。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "polite-11.mp3": {
+    "text": "ドアが閉まります。ご注意ください。",
+    "say": "ドアが閉まります。ご注意ください。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "casual-01.mp3": {
+    "text": "やば、電車遅れてる。",
+    "say": "やば、電車遅れてる。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-02.mp3": {
+    "text": "マジ？どのくらい？",
+    "say": "マジ？どのくらい？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-03.mp3": {
+    "text": "十五分だって。人身事故っぽい。",
+    "say": "十五分だって。人身事故っぽい。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-04.mp3": {
+    "text": "うわ、最悪。間に合うかな。",
+    "say": "うわ、最悪。間に合うかな。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-05.mp3": {
+    "text": "次で乗り換えね。",
+    "say": "次で乗り換えね。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-06.mp3": {
+    "text": "何線だっけ？",
+    "say": "何線だっけ？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-07.mp3": {
+    "text": "中央線。四番線ね。",
+    "say": "中央線。四番線ね。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-08.mp3": {
+    "text": "了解。あ、来た来た。",
+    "say": "了解。あ、来た来た。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  },
+  "casual-09.mp3": {
+    "text": "混んでるねー。奥まで詰めよ。",
+    "say": "混んでるねー。奥まで詰めよ。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1.08
+  },
+  "casual-10.mp3": {
+    "text": "すみません、降りまーす。",
+    "say": "すみません、降りまーす。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1.08
+  }
+}
