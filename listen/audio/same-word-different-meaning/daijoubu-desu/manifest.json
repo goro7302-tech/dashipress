@@ -1,0 +1,38 @@
+{
+  "q1-01.mp3": {
+    "text": "レジ袋はご利用ですか？",
+    "say": "レジ袋はご利用ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q1-02.mp3": {
+    "text": "あ、大丈夫です。",
+    "say": "あ、大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q1-03.mp3": {
+    "text": "かしこまりました。シール貼っておきますね。",
+    "say": "かしこまりました。シール貼っておきますね。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-01.mp3": {
+    "text": "来週の会議、木曜の三時に変えても大丈夫ですか？",
+    "say": "来週の会議、木曜の三時に変えても大丈夫ですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-02.mp3": {
+    "text": "はい、大丈夫です。",
+    "say": "はい、大丈夫です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q2-03.mp3": {
+    "text": "よかった。じゃあ、みんなに連絡しておきますね。",
+    "say": "よかった。じゃあ、みんなに連絡しておきますね。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "q1-01.mp3": {
+    "text": "お水のおかわり、いかがですか？",
+    "say": "お水のおかわり、いかがですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q1-02.mp3": {
+    "text": "あ、いいです。ありがとうございます。",
+    "say": "あ、いいです。ありがとうございます。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q1-03.mp3": {
+    "text": "かしこまりました。",
+    "say": "かしこまりました。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-01.mp3": {
+    "text": "裾、この長さでいいですか？",
+    "say": "裾、この長さでいいですか？",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-02.mp3": {
+    "text": "はい、いいです。",
+    "say": "はい、いいです。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q2-03.mp3": {
+    "text": "では、この長さでお直ししますね。",
+    "say": "では、この長さでお直ししますね。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  }
+}
