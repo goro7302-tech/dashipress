@@ -1,0 +1,38 @@
+{
+  "q1-01.mp3": {
+    "text": "今こちらのカードにご入会いただくと、ポイントが五倍になるんですが…。",
+    "say": "今こちらのカードにご入会いただくと、ポイントが五倍になるんですが…。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q1-02.mp3": {
+    "text": "いえ、結構です。",
+    "say": "いえ、結構です。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q1-03.mp3": {
+    "text": "失礼いたしました。",
+    "say": "失礼いたしました。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-01.mp3": {
+    "text": "この書類、コピーでもいいですか？",
+    "say": "この書類、コピーでもいいですか？",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  },
+  "q2-02.mp3": {
+    "text": "はい、コピーで結構です。",
+    "say": "はい、コピーで結構です。",
+    "voice": "ja-JP-Chirp3-HD-Aoede",
+    "speakingRate": 1
+  },
+  "q2-03.mp3": {
+    "text": "よかった。ありがとうございます。",
+    "say": "よかった。ありがとうございます。",
+    "voice": "ja-JP-Chirp3-HD-Charon",
+    "speakingRate": 1
+  }
+}
