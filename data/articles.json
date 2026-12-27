@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "slug": "japanese-taxes-for-foreign-employees",
+      "title": "Read Your Payslip, Keep Your Refund: Japanese Taxes for Foreign Employees",
+      "subtitle": "Understand every line of your Japanese payslip, avoid the second-year resident tax shock, and claim the deductions and refunds most foreign employees miss.",
+      "category": "Living in Japan",
+      "tags": [
+        "taxes",
+        "payslip",
+        "resident tax",
+        "year-end adjustment",
+        "kakutei shinkoku",
+        "furusato nozei",
+        "living in Japan",
+        "foreign residents"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 18,
+      "publishedAt": "2026-12-27",
+      "cover": {
+        "emoji": "🧾",
+        "hue": 152
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "The Big Picture: Four Things Leave Your Salary",
+        "Reading Your Payslip (Kyūyo Meisai) Line by Line",
+        "Resident Tax: The Bill That Runs a Year Behind",
+        "Year-End Adjustment (Nenmatsu Chōsei) Without Mistakes",
+        "When You Need a Tax Return (Kakutei Shinkoku), and When You Want One",
+        "Furusato Nōzei and Other Legal Ways to Pay Less",
+        "Life Events: Changing Jobs, Side Income, Foreign Income and Leaving Japan",
+        "Your Tax Calendar, Document Checklist and HR Templates"
+      ],
+      "previewMarkdown": "# Read Your Payslip, Keep Your Refund\n\nIf you work for a Japanese company, almost all of your tax is handled for you. That sounds reassuring until your take-home pay drops for no obvious reason, an envelope from city hall asks for money you thought you had already paid, or a colleague mentions a refund you never knew existed. Japan's system for salaried workers is efficient, but it assumes you know which forms to hand in and when. Most of the money foreign employees lose is lost through paperwork they never submitted.\n\nThis guide is for foreign residents employed by a company in Japan and paid a monthly salary. It explains what comes out of your pay, how to check it, and how to claim what you are owed.\n\n## The big picture: four things leave your salary\n\nEvery month, your employer withholds four kinds of payments before your money reaches your bank account:\n\n1. **Social insurance (shakai hoken, 社会保険)**: health insurance, employee pension, employment insurance and, from age 40, long-term care insurance. Usually the biggest deduction.\n2. **Income tax (shotokuzei, 所得税)**: national tax, withheld monthly as an estimate and corrected at the end of the year.\n3. **Resident tax (jūminzei, 住民税)**: prefectural and municipal tax, charged on **last year's** income.\n4. **Company deductions**: company housing, union fees, meal plans, savings schemes.\n\nTwo facts confuse newcomers more than anything else:\n\n- **Resident tax runs a year behind.** It is calculated from your income for the previous January to December and billed from June. If you had no Japanese income last year, you may pay little or nothing at first. Then, from June of your second year, deductions start and your net pay drops. Budget for it now.\n- **Monthly income tax withholding is only an estimate.** The year-end adjustment (nenmatsu chōsei, 年末調整) recalculates it in late autumn based on the forms you submit. Skip or rush the forms and you may overpay.\n\n*This guide explains how the system generally works. It is not tax advice. Rules and amounts change, so confirm details with the National Tax Agency, your municipal tax office or a licensed tax accountant (zeirishi, 税理士).*",
+      "faq": [
+        {
+          "question": "Why did my take-home pay drop in my second year working in Japan?",
+          "answer": "Usually because resident tax (jūminzei) has started. It is calculated on the previous January to December income and billed from June, so if you had no Japanese income in your first year, deductions often begin in June of your second year."
+        },
+        {
+          "question": "What gets deducted from a salary in Japan?",
+          "answer": "Employers typically withhold social insurance (health insurance, employee pension, employment insurance and, from age 40, long-term care insurance), national income tax, resident tax, and company deductions such as housing or union fees. Social insurance is usually the largest deduction."
+        },
+        {
+          "question": "What is nenmatsu chōsei (year-end adjustment)?",
+          "answer": "It is the process in late autumn where your employer recalculates the income tax withheld from your salary during the year, based on the deduction forms you submit. Monthly withholding is only an estimate, so missing or incomplete forms can mean you overpay."
+        },
+        {
+          "question": "Is this guide professional tax advice?",
+          "answer": "No. It explains how the Japanese system generally works for salaried foreign employees. Because rules and amounts change, you should confirm details with the National Tax Agency, your municipal tax office or a licensed tax accountant (zeirishi)."
+        }
+      ]
+    },
+    {
       "slug": "keigo-polite-japanese-adult-learners",
       "title": "Polite Without Panic: Keigo for Adult Learners of Japanese",
       "subtitle": "Learn the small core of honorific Japanese you need to speak, the larger set you need to understand, and ready-made scripts for shops, phone calls, emails and workplaces.",
