@@ -1,6 +1,61 @@
 {
   "articles": [
     {
+      "slug": "inside-the-kaisha-first-year-japanese-company",
+      "title": "Inside the Kaisha: Thriving in Your First Year at a Japanese Company",
+      "subtitle": "The unwritten rules of Japanese workplaces (how decisions get made, how to report, how to read a 'no,' how to take leave and handle after-hours life) decoded into scripts, templates and checklists you can use from day one.",
+      "category": "Business",
+      "tags": [
+        "Japanese workplace culture",
+        "horenso",
+        "nemawashi",
+        "ringi",
+        "working in Japan",
+        "nomikai",
+        "paid leave",
+        "foreign employees",
+        "business etiquette"
+      ],
+      "priceUsd": 12,
+      "readingMinutes": 18,
+      "publishedAt": "2026-12-30",
+      "cover": {
+        "emoji": "🏢",
+        "hue": 214
+      },
+      "aiAssisted": true,
+      "checkoutUrl": "",
+      "tableOfContents": [
+        "How a Japanese Company Actually Makes Decisions",
+        "Hōrensō: The Reporting Rhythm Your Boss Expects",
+        "Meetings, Silence and Reading a Soft 'No'",
+        "Internal Communication: Greetings, Chat and Email",
+        "Hours, Overtime and Paid Leave",
+        "After Hours: Nomikai and Office Social Life",
+        "Evaluations, Transfers and Building Your Path",
+        "When Things Go Wrong: Mistakes, Conflict and Where to Get Help"
+      ],
+      "previewMarkdown": "# Inside the Kaisha: Thriving in Your First Year at a Japanese Company\n\nYou got the offer and the visa came through. Now comes the part no job-search guide covers. On your first Monday, everyone stands for the morning meeting. Your manager hands you a document covered in tiny red stamps. A colleague says your idea is \"a little difficult,\" and you can't tell whether that means yes, no or try again.\n\nMany foreign professionals who struggle in their first year at a Japanese company (*kaisha*, 会社) aren't struggling with the work. They're struggling because the rules are invisible. Nobody wrote them down, because to everyone else they're obvious.\n\nThis guide writes them down. It's for employees: people on a Japanese payroll, in a Japanese team, reporting to a Japanese manager. It covers how decisions really move, what your boss expects to hear from you and when, how to request leave without friction, what to do at a drinking party, and where to turn if something goes wrong.\n\n## Three things to start doing on day one\n\n**1. Say \"Otsukaresama desu\" (お疲れ様です).** It literally acknowledges someone's hard work. In practice it is the all-purpose greeting inside the company. Use it in the hallway, at the start of chat messages, and when a colleague returns from a client visit. You can't overuse it.\n\n**2. Report before you're asked.** Japanese teams run on *hōrensō* (報連相): *hōkoku* (report), *renraku* (inform) and *sōdan* (consult). If your manager has to ask \"how's that task going?\", you're already a step behind. A two-line update before anyone asks builds more trust than a brilliant result delivered in silence.\n\n**3. Read the *shūgyō kisoku* (就業規則, work rules).** Under Japanese labor law, employers with 10 or more regular employees must have written work rules and make them available to staff. They cover working hours, leave, overtime, dress, side jobs and resignation. Ask HR where to find them, and read them in your first week. Many questions you'd otherwise be nervous to ask are answered there.\n\nThe rest of this guide goes deeper, section by section, with Japanese phrases, message templates and a 90-day checklist.",
+      "faq": [
+        {
+          "question": "What does 'otsukaresama desu' mean and when do you say it at work in Japan?",
+          "answer": "It literally acknowledges someone's hard work, but inside Japanese companies it works as an all-purpose greeting. People say it in hallways, at the start of chat messages and when a colleague returns from a client visit. You can't really overuse it."
+        },
+        {
+          "question": "What is hōrensō in Japanese business culture?",
+          "answer": "Hōrensō (報連相) combines hōkoku (report), renraku (inform) and sōdan (consult). Japanese teams expect you to share progress before your manager has to ask. A short update sent unprompted builds more trust than a great result delivered in silence."
+        },
+        {
+          "question": "Do Japanese companies have to give employees written work rules?",
+          "answer": "Under Japanese labor law, employers with 10 or more regular employees must have written work rules, called shūgyō kisoku (就業規則), and make them available to staff. These rules cover working hours, leave, overtime, side jobs and resignation, so ask HR where to find them."
+        },
+        {
+          "question": "Is this guide for freelancers or for employees of Japanese companies?",
+          "answer": "It is written for employees: people on a Japanese payroll, working in a Japanese team and reporting to a Japanese manager. It covers decision-making, reporting, leave, after-hours socializing and where to get help if problems arise."
+        }
+      ]
+    },
+    {
       "slug": "japanese-taxes-for-foreign-employees",
       "title": "Read Your Payslip, Keep Your Refund: Japanese Taxes for Foreign Employees",
       "subtitle": "Understand every line of your Japanese payslip, avoid the second-year resident tax shock, and claim the deductions and refunds most foreign employees miss.",
