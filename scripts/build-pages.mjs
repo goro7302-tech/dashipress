@@ -129,7 +129,7 @@ ${header}
       <p>The full guide is delivered instantly as a downloadable file. Inside:</p>
       <ol>${toc}</ol>
       <a class="btn" ${checkout ? `href="${esc(checkout)}" rel="noopener"` : 'aria-disabled="true"'}>${checkout ? "Get the full guide" : "Coming soon"}</a>
-      <p class="note">Secure checkout by our payment partner. Taxes calculated at checkout. 14-day refund if the guide isn't useful to you.${a.aiAssisted ? " This guide was drafted with AI assistance." : ""}</p>
+      <p class="note">Secure checkout by our payment partner. Buying from Japan? 10% Japanese consumption tax (shown as &quot;CT&quot;) is added at checkout, so the total is ${price(Number(a.priceUsd) * 1.1)}. You can switch the checkout to yen. 14-day refund if the guide isn't useful to you.${a.aiAssisted ? " This guide was drafted with AI assistance." : ""}</p>
     </section>
 ${faq.length ? `    <section class="more faq">
       <h2>Common questions</h2>${faq.map((f) => `
