@@ -2,7 +2,9 @@
 // Usage: node render-pdf.mjs <guide.md> [out.pdf]
 // Needs Playwright's Chromium and fonts with Japanese glyphs (e.g. fonts-noto-cjk).
 
-import { readFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import { marked } from "marked";
 
@@ -77,3 +79,21 @@ await page.pdf({
 });
 await browser.close();
 console.log(`PDF written: ${output}`);
+
+// Record the page count in data/articles.json, so the guide page can say "8 chapters · 31 pages".
+// Chromium writes each page as its own "/Type /Page" object.
+const pdf = await readFile(output, "latin1");
+const pages = (pdf.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length;
+const slug = path.basename(input).replace(/\.md$/, "");
+const file = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../data/articles.json");
+try {
+  const catalog = JSON.parse(await readFile(file, "utf8"));
+  const a = catalog.articles.find((x) => x.slug === slug);
+  if (a && pages > 0) {
+    a.pages = pages;
+    await writeFile(file, JSON.stringify(catalog, null, 2) + "\n");
+    console.log(`Page count for "${slug}": ${pages}`);
+  }
+} catch (e) {
+  console.warn(`Could not record the page count: ${e.message}`);
+}

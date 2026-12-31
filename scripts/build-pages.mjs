@@ -8,7 +8,7 @@
 import { readFile, writeFile, mkdir, access, readdir, rm } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { root, SITE, BRAND, loadArticles, guidePath, guideUrl, day, esc, jsonLd, price, coverStyle, md, card } from "./lib/site.mjs";
+import { root, SITE, BRAND, loadArticles, guidePath, guideUrl, day, esc, jsonLd, price, coverStyle, md, card, length, buyUrl } from "./lib/site.mjs";
 import { buildSitemap } from "./build-sitemap.mjs";
 import { buildListen, loadScenes, scenesForGuide, scenePath } from "./build-listen.mjs";
 
@@ -61,7 +61,7 @@ async function guidePage(a, all, scenes = []) {
   const url = guideUrl(a);
   const hasCover = await exists(path.join(root, "covers", `${a.slug}.png`));
   const image = hasCover ? `${SITE}/covers/${encodeURIComponent(a.slug)}.png` : "";
-  const checkout = a.checkoutUrl || "";
+  const checkout = buyUrl(a.checkoutUrl);
   const toc = (a.tableOfContents || []).map((t) => `<li>${esc(t)}</li>`).join("");
   const more = related(a, all);
   const practice = scenesForGuide(scenes, a.slug);
@@ -122,7 +122,7 @@ ${header}
     <span class="chip">${esc(a.category)}</span>
     <h1>${esc(a.title)}</h1>
     <p class="sub">${esc(a.subtitle)}</p>
-    <p class="note">${Number(a.readingMinutes) || "?"} min read · Published <time datetime="${esc(day(a.publishedAt))}">${esc(day(a.publishedAt))}</time></p>
+    <p class="note">${length(a) ? `${esc(length(a))} · ` : ""}Published <time datetime="${esc(day(a.publishedAt))}">${esc(day(a.publishedAt))}</time></p>
     <div class="prose fade">${md(a.previewMarkdown)}</div>
     <section class="paywall">
       <h2>Keep reading — ${price(a.priceUsd)}</h2>
