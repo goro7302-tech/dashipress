@@ -53,7 +53,8 @@
           "question": "Is this guide for freelancers or for employees of Japanese companies?",
           "answer": "It is written for employees: people on a Japanese payroll, working in a Japanese team and reporting to a Japanese manager. It covers decision-making, reporting, leave, after-hours socializing and where to get help if problems arise."
         }
-      ]
+      ],
+      "pages": 31
     },
     {
       "slug": "japanese-taxes-for-foreign-employees",
@@ -107,7 +108,8 @@
           "question": "Is this guide professional tax advice?",
           "answer": "No. It explains how the Japanese system generally works for salaried foreign employees. Because rules and amounts change, you should confirm details with the National Tax Agency, your municipal tax office or a licensed tax accountant (zeirishi)."
         }
-      ]
+      ],
+      "pages": 32
     },
     {
       "slug": "keigo-polite-japanese-adult-learners",
@@ -160,7 +162,8 @@
           "question": "What is a simple way to make Japanese requests more polite?",
           "answer": "Replace ~te kudasai ('please do') with ~te itadakemasu ka ('could I have you do...?'). For example, Mō ichido itte itadakemasu ka? means 'Could you say that once more?' It works on the phone, at counters and at work."
         }
-      ]
+      ],
+      "pages": 32
     },
     {
       "slug": "seto-inland-sea-island-hopping-ferry-bicycle",
@@ -215,7 +218,8 @@
           "question": "What do you do with luggage while island hopping and cycling in Japan?",
           "answer": "Use luggage forwarding (takuhaibin) to send your suitcase ahead to a later hotel. You can then hop between islands and cycle the Shimanami Kaido with only a daypack."
         }
-      ]
+      ],
+      "pages": 30
     },
     {
       "slug": "hired-in-japan-foreign-professional-job-search",
@@ -267,7 +271,8 @@
           "question": "Do I need visa sponsorship to work in Japan?",
           "answer": "You need a status of residence that allows the work. If you don't already have one, you need an employer willing to sponsor you, so raise it at your very first contact with a company or recruiter. Confirm the details with the Immigration Services Agency."
         }
-      ]
+      ],
+      "pages": 31
     },
     {
       "slug": "navigating-japanese-healthcare-foreign-residents",
@@ -320,7 +325,8 @@
           "question": "What should I bring to a clinic in Japan?",
           "answer": "Three things: proof of insurance (your My Number Card registered for health insurance, or the document your insurer issued), cash, and a written list of your symptoms. A doctor who struggles with spoken English often reads it well. In an emergency, call 119."
         }
-      ]
+      ],
+      "pages": 34
     },
     {
       "slug": "order-like-a-regular-eating-out-in-japan",
@@ -374,7 +380,8 @@
           "question": "What do you say when you enter and leave a restaurant in Japan?",
           "answer": "You don't need to reply to いらっしゃいませ (irasshaimase, \"welcome\"); a small nod is enough. When asked how many people, say 二人です (futari desu) for two or 一人です (hitori desu) for one. On the way out, ごちそうさまでした (gochisōsama deshita) is the most appreciated phrase."
         }
-      ]
+      ],
+      "pages": 35
     },
     {
       "slug": "rural-japan-road-trip-rental-car-playbook",
@@ -481,7 +488,8 @@
           "question": "Why is my National Health Insurance bill so high after going freelance in Japan?",
           "answer": "National Health Insurance and resident tax are calculated on last year's income, so in your first freelance year they can reflect your old salary. A resident tax notice also typically arrives in June. Budget for these fixed costs before your first months of freelance income."
         }
-      ]
+      ],
+      "pages": 30
     },
     {
       "slug": "renting-an-apartment-in-japan-as-a-foreigner",
@@ -534,7 +542,8 @@
           "question": "How do I get my deposit back when I move out of a Japanese apartment?",
           "answer": "Document the flat on move-in day. Photograph every scratch, stain and dent with timestamps, and send copies to the management company. When you leave, that record often decides who pays for what."
         }
-      ]
+      ],
+      "pages": 37
     },
     {
       "slug": "san-in-coast-8-day-itinerary",
@@ -590,7 +599,8 @@
           "question": "What is a minshuku?",
           "answer": "A minshuku (民宿) is a family-run guesthouse, usually simpler than a ryokan (旅館), a traditional inn. Both are common along the San'in coast."
         }
-      ]
+      ],
+      "pages": 27
     },
     {
       "slug": "japanese-b2b-client-first-email-to-first-invoice",
@@ -644,7 +654,8 @@
           "question": "Why does invoice format matter with Japanese clients?",
           "answer": "The format, dates and wording of your quotation (mitsumorisho) and invoice (seikyūsho) decide whether you get paid on time. An invoice that arrives after the client's monthly cutoff can push payment back."
         }
-      ]
+      ],
+      "pages": 31
     },
     {
       "slug": "first-30-days-in-japan-paperwork-playbook",
@@ -752,7 +763,8 @@
           "question": "Why does Japanese in anime sound different from real Japanese?",
           "answer": "Writers use speech style as shorthand for character: the delinquent, the old professor, the rich girl, the samurai. Real Japanese adults spend most of the day in a narrow, polite, fairly neutral register, especially with people they don't know well."
         }
-      ]
+      ],
+      "pages": 31
     }
   ]
 }

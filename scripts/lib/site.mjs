@@ -26,6 +26,21 @@ export const jsonLd = (obj) =>
 export const price = (n) =>
   new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(Number(n) || 0);
 
+// What's inside, shown in place of a reading time: "8 chapters · 37 pages".
+// Pages come from the PDF (render-pdf.mjs writes them); chapters from the table of contents.
+export const length = (a) => {
+  const ch = (a.tableOfContents || []).length;
+  const pages = Number(a.pages) || 0;
+  return [ch && `${ch} chapters`, pages && `${pages} pages`].filter(Boolean).join(" · ");
+};
+
+// Send the buy button straight to Gumroad's checkout instead of the product page.
+// Other checkout links (Lemon Squeezy, Stripe) are used as they are.
+export const buyUrl = (u) => {
+  const m = String(u || "").match(/^https:\/\/[a-z0-9-]+\.gumroad\.com\/l\/([A-Za-z0-9_-]+)\/?$/);
+  return m ? `https://gumroad.com/checkout?product=${m[1]}&quantity=1` : u || "";
+};
+
 export const coverStyle = (a) => {
   const h = Number(a.cover?.hue ?? 20);
   return `background: linear-gradient(135deg, hsl(${h} 70% 82%), hsl(${(h + 40) % 360} 60% 68%));`;
@@ -77,6 +92,6 @@ export const card = (a) => `
           <span class="chip">${esc(a.category)}</span>
           <h2>${esc(a.title)}</h2>
           <p>${esc(a.subtitle)}</p>
-          <div class="meta"><span>${Number(a.readingMinutes) || "?"} min read</span><span class="price">${price(a.priceUsd)}</span></div>
+          <div class="meta"><span>${esc(length(a))}</span><span class="price">${price(a.priceUsd)}</span></div>
         </div>
       </a>`;

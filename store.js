@@ -72,6 +72,12 @@
     });
   }
 
-  window.Store = { cfg, esc, md, price, coverStyle, loadArticles, chrome };
+  const length = (a) => {
+    const ch = (a.tableOfContents || []).length;
+    const pages = Number(a.pages) || 0;
+    return [ch && `${ch} chapters`, pages && `${pages} pages`].filter(Boolean).join(" · ");
+  };
+
+  window.Store = { cfg, esc, md, price, length, coverStyle, loadArticles, chrome };
   document.addEventListener("DOMContentLoaded", chrome);
 })();
